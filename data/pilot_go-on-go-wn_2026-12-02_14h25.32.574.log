@@ -1,0 +1,1095 @@
+8.4902 	WARNING 	Trailing spaces were removed from the data file path 'C:\Users\talb\Desktop\experiment_white_noise\actual_experiment\data/pilot_go-on-go-wn_2026-12-02_14h25.32.574', it will be saved as 'C:\Users\talb\Desktop\experiment_white_noise\actual_experiment\data\pilot_go-on-go-wn_2026-12-02_14h25.32.574'.
+8.4930 	DEBUG 	Fullscreen settings ignored as running in pilot mode.
+8.4939 	INFO 	Loaded monitor calibration from ['2026_11_22 16:40']
+8.7582 	INFO 	Using renderer 'Intel(R) Arc(TM) Graphics' for graphics
+8.7582 	INFO 	OpenGL version supported by driver is 4..
+8.8166 	EXP 	Created window1 = Window(allowGUI=False, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000019EAEFC58D0>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000019EAEFC4250>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0.    , 0.    , 0.2431]), colorSpace='rgb', depthBits=8, fullscr=False, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x0000019EAF097460>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(560.0), np.float64(300.0)], screen=0, size=array([800, 600]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+8.8167 	EXP 	window1: backgroundImage = ''
+8.8167 	EXP 	window1: backgroundFit = 'fill'
+8.8355 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.8518 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.8635 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.8727 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.8819 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.8907 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.8999 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.9180 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.9269 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.9359 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.9454 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.9554 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.9645 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.9763 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.9904 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.0025 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.0117 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.0263 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.0352 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.0536 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.0682 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.0688 	DEBUG 	Uploading Texture Font fontname to graphics card
+9.0756 	DEBUG 	Upload of Texture Font fontname complete
+9.0997 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.1092 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.1184 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.1187 	DEBUG 	Uploading Texture Font fontname to graphics card
+9.1221 	DEBUG 	Upload of Texture Font fontname complete
+9.1243 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+9.1244 	EXP 	window1: recordFrameIntervals = False
+9.2907 	EXP 	window1: recordFrameIntervals = True
+10.9578 	EXP 	window1: recordFrameIntervals = False
+10.9578 	EXP 	Screen (0) actual frame rate measured at 60.05Hz
+10.9833 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.9926 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+11.0018 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+11.0195 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+11.0306 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+11.0401 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+11.0489 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+11.0637 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+11.0833 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+11.0979 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+11.0983 	DEBUG 	Uploading Texture Font fontname to graphics card
+11.0991 	DEBUG 	Upload of Texture Font fontname complete
+11.3650 	INFO 	keyboard.Keyboard is using ptb backend.
+11.7176 	DEBUG 	Found speaker device: Headset Earphone (Jabra Evolve 65) (7.0)
+11.7903 	INFO 	New audio device 7 with handle 0 opened as PortAudio stream:
+11.7904 	INFO 	For 2 channels Playback: Audio subsystem is Windows WASAPI, Audio device name is Headset Earphone (Jabra Evolve 65)
+11.7904 	INFO 	Real samplerate 48000.000000 Hz. Input latency 0.000000 msecs, Output latency 22.000000 msecs.
+11.7904 	INFO 	Created stream for speaker device: Headset Earphone (Jabra Evolve 65) (7.0)
+11.7925 	EXP 	go-on-go-wn: status = STARTED
+11.8787 	EXP 	Created intro_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.09), italic=False, languageStyle='LTR', name='intro_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+11.8827 	INFO 	Loaded psychtoolbox audio version 3.0.19.696976569
+11.8830 	DEBUG 	Found speaker device: Headset Earphone (Jabra Evolve 65) (7.0)
+11.8866 	INFO 	Created stream for speaker device: Headset Earphone (Jabra Evolve 65) (7.0)
+11.8884 	EXP 	: sampleRate = 48000
+11.8885 	EXP 	: channels = None
+11.8889 	EXP 	: sampleRate = 44100
+12.9914 	INFO 	Resampled audio from 44100Hz to 48000Hz using method 'default'.
+13.0510 	DEBUG 	Found speaker device: Headset Earphone (Jabra Evolve 65) (7.0)
+13.0550 	INFO 	Created stream for speaker device: Headset Earphone (Jabra Evolve 65) (7.0)
+13.0565 	EXP 	: sampleRate = 48000
+13.0566 	EXP 	: channels = None
+13.0569 	EXP 	: sampleRate = 44100
+14.1047 	INFO 	Resampled audio from 44100Hz to 48000Hz using method 'default'.
+14.1525 	EXP 	Created countdown_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.2, italic=False, languageStyle='LTR', name='countdown_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+14.1540 	EXP 	Created practice_xo = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.3, italic=False, languageStyle='LTR', name='practice_xo', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+14.1561 	EXP 	Created fixation_p = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='fixation_p', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+14.1704 	EXP 	Created before_1_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.09), italic=False, languageStyle='LTR', name='before_1_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+14.1791 	EXP 	Created text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.09), italic=False, languageStyle='LTR', name='text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='Ready to begin!\n\nPress SPACE to start.', units='height', win=Window(...), wrapWidth=1)
+14.1798 	EXP 	Created countdown_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.2, italic=False, languageStyle='LTR', name='countdown_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+14.1805 	EXP 	Created run_a = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.2, italic=False, languageStyle='LTR', name='run_a', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+14.1810 	EXP 	Created fixation1 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='fixation1', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+14.1869 	EXP 	Created break_between = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05), italic=False, languageStyle='LTR', name='break_between', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='First part done. \nYou have a 30 second break', units='height', win=Window(...), wrapWidth=1)
+14.1941 	EXP 	Created text_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05), italic=False, languageStyle='LTR', name='text_2', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+14.1951 	EXP 	Created countdown_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.2, italic=False, languageStyle='LTR', name='countdown_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+14.1959 	EXP 	Created text_3 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.2, italic=False, languageStyle='LTR', name='text_3', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+14.1966 	EXP 	Created fixation2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='fixation2', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+0.0273 	INFO 	Keyboard events cleared
+0.0272 	EXP 	intro_text: autoDraw = True
+1.8485 	DATA 	Keypress: space
+1.8699 	EXP 	Device response: <KeyPress from None: t=1.8469404999632388, value=space, duration=None>
+1.8794 	DEBUG 	Read csv file with pandas: countdown.csv
+1.8807 	DEBUG 	Clearing unnamed columns from countdown.csv
+1.8811 	EXP 	Imported countdown.csv as conditions, 3 conditions, 1 params
+1.8814 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'count_nums': np.int64(3), 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+1.8926 	EXP 	intro_text: autoDraw = False
+1.8926 	EXP 	countdown_text: height = np.float64(0.2)
+1.8926 	EXP 	countdown_text: height = np.float64(0.2)
+1.8926 	EXP 	countdown_text: height = np.float64(0.2)
+1.8926 	EXP 	countdown_text: text = np.int64(3)
+1.8926 	EXP 	countdown_text: autoDraw = True
+1.9145 	EXP 	Device response: <KeyPress from None: t=1.8469404999632388, value=space, duration=0.052218700060620904>
+2.8803 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'count_nums': np.int64(2), 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+2.8939 	EXP 	countdown_text: autoDraw = False
+2.8939 	EXP 	countdown_text: height = np.float64(0.2)
+2.8939 	EXP 	countdown_text: height = np.float64(0.2)
+2.8939 	EXP 	countdown_text: height = np.float64(0.2)
+2.8939 	EXP 	countdown_text: text = np.int64(2)
+2.8939 	EXP 	countdown_text: autoDraw = True
+3.8803 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'count_nums': np.int64(1), 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+3.8937 	EXP 	countdown_text: autoDraw = False
+3.8937 	EXP 	countdown_text: height = np.float64(0.2)
+3.8937 	EXP 	countdown_text: height = np.float64(0.2)
+3.8937 	EXP 	countdown_text: height = np.float64(0.2)
+3.8937 	EXP 	countdown_text: text = np.int64(1)
+3.8937 	EXP 	countdown_text: autoDraw = True
+4.8869 	DEBUG 	Read csv file with pandas: practice_conditions.csv
+4.8879 	DEBUG 	Clearing unnamed columns from practice_conditions.csv
+4.8888 	EXP 	Imported practice_conditions.csv as conditions, 16 conditions, 4 params
+4.8892 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corr_ans': 'space', 'isi_duration': np.float64(0.41), 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+4.9093 	EXP 	countdown_text: autoDraw = False
+4.9093 	EXP 	practice_xo: height = np.float64(0.3)
+4.9093 	EXP 	practice_xo: height = np.float64(0.3)
+4.9093 	EXP 	practice_xo: height = np.float64(0.3)
+4.9093 	EXP 	practice_xo: text = 'O'
+4.9093 	EXP 	fixation_p: height = np.float64(0.1)
+4.9093 	EXP 	fixation_p: height = np.float64(0.1)
+4.9093 	EXP 	fixation_p: height = np.float64(0.1)
+4.9093 	EXP 	fixation_p: text = '+'
+6.8769 	INFO 	Keyboard events cleared
+6.8768 	EXP 	practice_xo: autoDraw = True
+7.3771 	EXP 	practice_xo: autoDraw = False
+7.3939 	EXP 	fixation_p: autoDraw = True
+8.8796 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corr_ans': 'space', 'isi_duration': np.float64(0.73), 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+8.8934 	INFO 	Keyboard events cleared
+8.8933 	EXP 	practice_xo: autoDraw = False
+8.8933 	EXP 	fixation_p: autoDraw = False
+8.8933 	EXP 	practice_xo: text = 'O'
+8.8933 	EXP 	fixation_p: text = '+'
+8.8933 	EXP 	practice_xo: autoDraw = True
+9.3929 	EXP 	practice_xo: autoDraw = False
+9.3929 	EXP 	fixation_p: autoDraw = True
+10.8820 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corr_ans': 'space', 'isi_duration': np.float64(0.57), 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+10.8949 	INFO 	Keyboard events cleared
+10.8947 	EXP 	practice_xo: autoDraw = False
+10.8947 	EXP 	fixation_p: autoDraw = False
+10.8947 	EXP 	practice_xo: text = 'O'
+10.8947 	EXP 	fixation_p: text = '+'
+10.8947 	EXP 	practice_xo: autoDraw = True
+11.3930 	EXP 	fixation_p: autoDraw = True
+11.4104 	EXP 	practice_xo: autoDraw = False
+12.8797 	EXP 	New trial (rep=0, index=3): <Trial 3 (3 in rep 0) data={'stimulus': 'X', 'trial_type': 'nogo', 'corr_ans': None, 'isi_duration': np.float64(0.7), 'thisN': 3, 'thisTrialN': 3, 'thisRepN': 0}>
+12.8932 	INFO 	Keyboard events cleared
+12.8931 	EXP 	practice_xo: autoDraw = False
+12.8931 	EXP 	fixation_p: autoDraw = False
+12.8931 	EXP 	practice_xo: height = np.float64(0.3)
+12.8931 	EXP 	practice_xo: height = np.float64(0.3)
+12.8931 	EXP 	practice_xo: height = np.float64(0.3)
+12.8931 	EXP 	practice_xo: text = 'X'
+12.8931 	EXP 	fixation_p: text = '+'
+12.8931 	EXP 	practice_xo: autoDraw = True
+13.1810 	EXP 	Device response: <KeyPress from None: t=13.178997499984689, value=space, duration=None>
+13.1818 	DATA 	Keypress: space
+13.2963 	EXP 	Device response: <KeyPress from None: t=13.178997499984689, value=space, duration=0.1024930999847129>
+13.3930 	EXP 	practice_xo: autoDraw = False
+13.3930 	EXP 	fixation_p: autoDraw = True
+14.8794 	EXP 	New trial (rep=0, index=4): <Trial 4 (4 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corr_ans': 'space', 'isi_duration': np.float64(0.4), 'thisN': 4, 'thisTrialN': 4, 'thisRepN': 0}>
+14.8933 	INFO 	Keyboard events cleared
+14.8931 	EXP 	practice_xo: autoDraw = False
+14.8931 	EXP 	fixation_p: autoDraw = False
+14.8931 	EXP 	practice_xo: height = np.float64(0.3)
+14.8931 	EXP 	practice_xo: height = np.float64(0.3)
+14.8931 	EXP 	practice_xo: height = np.float64(0.3)
+14.8931 	EXP 	practice_xo: text = 'O'
+14.8931 	EXP 	fixation_p: text = '+'
+14.8931 	EXP 	practice_xo: autoDraw = True
+15.1464 	EXP 	Device response: <KeyPress from None: t=15.135453399969265, value=space, duration=None>
+15.1472 	DATA 	Keypress: space
+15.2462 	EXP 	Device response: <KeyPress from None: t=15.135453399969265, value=space, duration=0.0994724000338465>
+15.3929 	EXP 	practice_xo: autoDraw = False
+15.3929 	EXP 	fixation_p: autoDraw = True
+16.8794 	EXP 	New trial (rep=0, index=5): <Trial 5 (5 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corr_ans': 'space', 'isi_duration': np.float64(0.58), 'thisN': 5, 'thisTrialN': 5, 'thisRepN': 0}>
+16.8927 	INFO 	Keyboard events cleared
+16.8926 	EXP 	practice_xo: autoDraw = False
+16.8926 	EXP 	fixation_p: autoDraw = False
+16.8926 	EXP 	practice_xo: text = 'O'
+16.8926 	EXP 	fixation_p: text = '+'
+16.8926 	EXP 	practice_xo: autoDraw = True
+17.3927 	EXP 	practice_xo: autoDraw = False
+17.3927 	EXP 	fixation_p: autoDraw = True
+18.8797 	EXP 	New trial (rep=0, index=6): <Trial 6 (6 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corr_ans': 'space', 'isi_duration': np.float64(0.69), 'thisN': 6, 'thisTrialN': 6, 'thisRepN': 0}>
+18.8927 	INFO 	Keyboard events cleared
+18.8926 	EXP 	practice_xo: autoDraw = False
+18.8926 	EXP 	fixation_p: autoDraw = False
+18.8926 	EXP 	practice_xo: text = 'O'
+18.8926 	EXP 	fixation_p: text = '+'
+18.8926 	EXP 	practice_xo: autoDraw = True
+19.3928 	EXP 	practice_xo: autoDraw = False
+19.3928 	EXP 	fixation_p: autoDraw = True
+20.8801 	EXP 	New trial (rep=0, index=7): <Trial 7 (7 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corr_ans': 'space', 'isi_duration': np.float64(0.49), 'thisN': 7, 'thisTrialN': 7, 'thisRepN': 0}>
+20.8934 	INFO 	Keyboard events cleared
+20.8932 	EXP 	practice_xo: autoDraw = False
+20.8932 	EXP 	fixation_p: autoDraw = False
+20.8932 	EXP 	practice_xo: text = 'O'
+20.8932 	EXP 	fixation_p: text = '+'
+20.8932 	EXP 	practice_xo: autoDraw = True
+21.3925 	EXP 	practice_xo: autoDraw = False
+21.3925 	EXP 	fixation_p: autoDraw = True
+22.8815 	EXP 	New trial (rep=0, index=8): <Trial 8 (8 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corr_ans': 'space', 'isi_duration': np.float64(0.78), 'thisN': 8, 'thisTrialN': 8, 'thisRepN': 0}>
+22.8939 	INFO 	Keyboard events cleared
+22.8937 	EXP 	practice_xo: autoDraw = False
+22.8937 	EXP 	fixation_p: autoDraw = False
+22.8937 	EXP 	practice_xo: text = 'O'
+22.8937 	EXP 	fixation_p: text = '+'
+22.8937 	EXP 	practice_xo: autoDraw = True
+23.3923 	EXP 	practice_xo: autoDraw = False
+23.3923 	EXP 	fixation_p: autoDraw = True
+24.8794 	EXP 	New trial (rep=0, index=9): <Trial 9 (9 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corr_ans': 'space', 'isi_duration': np.float64(0.76), 'thisN': 9, 'thisTrialN': 9, 'thisRepN': 0}>
+24.8928 	INFO 	Keyboard events cleared
+24.8926 	EXP 	practice_xo: autoDraw = False
+24.8926 	EXP 	fixation_p: autoDraw = False
+24.8926 	EXP 	practice_xo: text = 'O'
+24.8926 	EXP 	fixation_p: text = '+'
+24.8926 	EXP 	practice_xo: autoDraw = True
+25.3921 	EXP 	practice_xo: autoDraw = False
+25.3921 	EXP 	fixation_p: autoDraw = True
+26.8793 	EXP 	New trial (rep=0, index=10): <Trial 10 (10 in rep 0) data={'stimulus': 'X', 'trial_type': 'nogo', 'corr_ans': None, 'isi_duration': np.float64(0.41), 'thisN': 10, 'thisTrialN': 10, 'thisRepN': 0}>
+26.8924 	INFO 	Keyboard events cleared
+26.8923 	EXP 	practice_xo: autoDraw = False
+26.8923 	EXP 	fixation_p: autoDraw = False
+26.8923 	EXP 	practice_xo: height = np.float64(0.3)
+26.8923 	EXP 	practice_xo: height = np.float64(0.3)
+26.8923 	EXP 	practice_xo: height = np.float64(0.3)
+26.8923 	EXP 	practice_xo: text = 'X'
+26.8923 	EXP 	fixation_p: text = '+'
+26.8923 	EXP 	practice_xo: autoDraw = True
+27.3923 	EXP 	practice_xo: autoDraw = False
+27.3923 	EXP 	fixation_p: autoDraw = True
+28.8802 	EXP 	New trial (rep=0, index=11): <Trial 11 (11 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corr_ans': 'space', 'isi_duration': np.float64(0.41), 'thisN': 11, 'thisTrialN': 11, 'thisRepN': 0}>
+28.8939 	INFO 	Keyboard events cleared
+28.8938 	EXP 	practice_xo: autoDraw = False
+28.8938 	EXP 	fixation_p: autoDraw = False
+28.8938 	EXP 	practice_xo: height = np.float64(0.3)
+28.8938 	EXP 	practice_xo: height = np.float64(0.3)
+28.8938 	EXP 	practice_xo: height = np.float64(0.3)
+28.8938 	EXP 	practice_xo: text = 'O'
+28.8938 	EXP 	fixation_p: text = '+'
+28.8938 	EXP 	practice_xo: autoDraw = True
+29.3919 	EXP 	fixation_p: autoDraw = True
+29.4088 	EXP 	practice_xo: autoDraw = False
+30.8785 	EXP 	New trial (rep=0, index=12): <Trial 12 (12 in rep 0) data={'stimulus': 'X', 'trial_type': 'nogo', 'corr_ans': None, 'isi_duration': np.float64(0.62), 'thisN': 12, 'thisTrialN': 12, 'thisRepN': 0}>
+30.8921 	INFO 	Keyboard events cleared
+30.8920 	EXP 	practice_xo: autoDraw = False
+30.8920 	EXP 	fixation_p: autoDraw = False
+30.8920 	EXP 	practice_xo: height = np.float64(0.3)
+30.8920 	EXP 	practice_xo: height = np.float64(0.3)
+30.8920 	EXP 	practice_xo: height = np.float64(0.3)
+30.8920 	EXP 	practice_xo: text = 'X'
+30.8920 	EXP 	fixation_p: text = '+'
+30.8920 	EXP 	practice_xo: autoDraw = True
+31.3920 	EXP 	practice_xo: autoDraw = False
+31.3920 	EXP 	fixation_p: autoDraw = True
+32.8788 	EXP 	New trial (rep=0, index=13): <Trial 13 (13 in rep 0) data={'stimulus': 'X', 'trial_type': 'nogo', 'corr_ans': None, 'isi_duration': np.float64(0.78), 'thisN': 13, 'thisTrialN': 13, 'thisRepN': 0}>
+32.8920 	INFO 	Keyboard events cleared
+32.8919 	EXP 	practice_xo: autoDraw = False
+32.8919 	EXP 	fixation_p: autoDraw = False
+32.8919 	EXP 	practice_xo: text = 'X'
+32.8919 	EXP 	fixation_p: text = '+'
+32.8919 	EXP 	practice_xo: autoDraw = True
+33.3921 	EXP 	practice_xo: autoDraw = False
+33.3921 	EXP 	fixation_p: autoDraw = True
+34.8783 	EXP 	New trial (rep=0, index=14): <Trial 14 (14 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corr_ans': 'space', 'isi_duration': np.float64(0.55), 'thisN': 14, 'thisTrialN': 14, 'thisRepN': 0}>
+34.8920 	INFO 	Keyboard events cleared
+34.8918 	EXP 	practice_xo: autoDraw = False
+34.8918 	EXP 	fixation_p: autoDraw = False
+34.8918 	EXP 	practice_xo: height = np.float64(0.3)
+34.8918 	EXP 	practice_xo: height = np.float64(0.3)
+34.8918 	EXP 	practice_xo: height = np.float64(0.3)
+34.8918 	EXP 	practice_xo: text = 'O'
+34.8918 	EXP 	fixation_p: text = '+'
+34.8918 	EXP 	practice_xo: autoDraw = True
+35.3915 	EXP 	practice_xo: autoDraw = False
+35.3915 	EXP 	fixation_p: autoDraw = True
+36.8783 	EXP 	New trial (rep=0, index=15): <Trial 15 (15 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corr_ans': 'space', 'isi_duration': np.float64(0.49), 'thisN': 15, 'thisTrialN': 15, 'thisRepN': 0}>
+36.8918 	INFO 	Keyboard events cleared
+36.8917 	EXP 	practice_xo: autoDraw = False
+36.8917 	EXP 	fixation_p: autoDraw = False
+36.8917 	EXP 	practice_xo: text = 'O'
+36.8917 	EXP 	fixation_p: text = '+'
+36.8917 	EXP 	practice_xo: autoDraw = True
+37.3923 	EXP 	practice_xo: autoDraw = False
+37.3923 	EXP 	fixation_p: autoDraw = True
+38.8917 	EXP 	practice_xo: autoDraw = False
+38.8917 	EXP 	fixation_p: autoDraw = False
+38.8917 	EXP 	before_1_text: autoDraw = True
+40.8915 	INFO 	Keyboard events cleared
+40.8914 	EXP 	before_1_text: autoDraw = False
+40.8914 	EXP 	text: autoDraw = True
+42.6122 	EXP 	Device response: <KeyPress from None: t=42.60627640003804, value=space, duration=None>
+42.6166 	DEBUG 	Read csv file with pandas: countdown.csv
+42.6175 	DEBUG 	Clearing unnamed columns from countdown.csv
+42.6178 	EXP 	Imported countdown.csv as conditions, 3 conditions, 1 params
+42.6181 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'count_nums': np.int64(3), 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+42.6226 	DATA 	Keypress: space
+42.6403 	EXP 	text: autoDraw = False
+42.6403 	EXP 	countdown_text: height = np.float64(0.2)
+42.6403 	EXP 	countdown_text: height = np.float64(0.2)
+42.6403 	EXP 	countdown_text: height = np.float64(0.2)
+42.6403 	EXP 	countdown_text: text = np.int64(3)
+42.6403 	EXP 	countdown_text: autoDraw = True
+42.6951 	EXP 	Device response: <KeyPress from None: t=42.60627640003804, value=space, duration=0.0788915999000892>
+43.6287 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'count_nums': np.int64(2), 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+43.6424 	EXP 	countdown_text: autoDraw = False
+43.6424 	EXP 	countdown_text: height = np.float64(0.2)
+43.6424 	EXP 	countdown_text: height = np.float64(0.2)
+43.6424 	EXP 	countdown_text: height = np.float64(0.2)
+43.6424 	EXP 	countdown_text: text = np.int64(2)
+43.6424 	EXP 	countdown_text: autoDraw = True
+44.6285 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'count_nums': np.int64(1), 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+44.6442 	EXP 	countdown_text: autoDraw = False
+44.6442 	EXP 	countdown_text: height = np.float64(0.2)
+44.6442 	EXP 	countdown_text: height = np.float64(0.2)
+44.6442 	EXP 	countdown_text: height = np.float64(0.2)
+44.6442 	EXP 	countdown_text: text = np.int64(1)
+44.6442 	EXP 	countdown_text: autoDraw = True
+45.6339 	DEBUG 	Read csv file with pandas: block1_trials.csv
+45.6352 	DEBUG 	Clearing unnamed columns from block1_trials.csv
+45.6398 	EXP 	Imported block1_trials.csv as conditions, 120 conditions, 6 params
+45.6413 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.449), 'blank_dur': np.float64(1.113), 'trial_dur': np.float64(1.562), 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+45.6571 	EXP 	countdown_text: autoDraw = False
+45.6571 	EXP 	run_a: height = np.float64(0.2)
+45.6571 	EXP 	run_a: height = np.float64(0.2)
+45.6571 	EXP 	run_a: height = np.float64(0.2)
+45.6571 	EXP 	run_a: text = 'O'
+45.6571 	EXP 	fixation1: height = np.float64(0.1)
+45.6571 	EXP 	fixation1: height = np.float64(0.1)
+45.6571 	EXP 	fixation1: height = np.float64(0.1)
+45.6571 	EXP 	fixation1: text = '+'
+47.6247 	INFO 	Keyboard events cleared
+47.6246 	EXP 	run_a: autoDraw = True
+48.0747 	EXP 	run_a: autoDraw = False
+48.0747 	EXP 	fixation1: autoDraw = True
+49.1775 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.449), 'blank_dur': np.float64(1.08), 'trial_dur': np.float64(1.529), 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+49.1908 	INFO 	Keyboard events cleared
+49.1907 	EXP 	fixation1: autoDraw = False
+49.1907 	EXP 	run_a: autoDraw = False
+49.1907 	EXP 	fixation1: autoDraw = False
+49.1907 	EXP 	run_a: text = 'O'
+49.1907 	EXP 	fixation1: text = '+'
+49.1907 	EXP 	run_a: autoDraw = True
+49.6408 	EXP 	run_a: autoDraw = False
+49.6408 	EXP 	fixation1: autoDraw = True
+50.7110 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.417), 'blank_dur': np.float64(1.092), 'trial_dur': np.float64(1.509), 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+50.7264 	INFO 	Keyboard events cleared
+50.7262 	EXP 	fixation1: autoDraw = False
+50.7262 	EXP 	run_a: autoDraw = False
+50.7262 	EXP 	fixation1: autoDraw = False
+50.7262 	EXP 	run_a: text = 'O'
+50.7262 	EXP 	fixation1: text = '+'
+50.7262 	EXP 	run_a: autoDraw = True
+51.1407 	EXP 	fixation1: autoDraw = True
+51.1574 	EXP 	run_a: autoDraw = False
+52.2282 	EXP 	New trial (rep=0, index=3): <Trial 3 (3 in rep 0) data={'stimulus': 'X', 'trial_type': 'nogo', 'corrAns': None, 'stim_dur': np.float64(0.499), 'blank_dur': np.float64(0.942), 'trial_dur': np.float64(1.441), 'thisN': 3, 'thisTrialN': 3, 'thisRepN': 0}>
+52.2412 	INFO 	Keyboard events cleared
+52.2411 	EXP 	fixation1: autoDraw = False
+52.2411 	EXP 	run_a: autoDraw = False
+52.2411 	EXP 	fixation1: autoDraw = False
+52.2411 	EXP 	run_a: height = np.float64(0.2)
+52.2411 	EXP 	run_a: height = np.float64(0.2)
+52.2411 	EXP 	run_a: height = np.float64(0.2)
+52.2411 	EXP 	run_a: text = 'X'
+52.2411 	EXP 	fixation1: text = '+'
+52.2411 	EXP 	run_a: autoDraw = True
+52.7404 	EXP 	run_a: autoDraw = False
+52.7404 	EXP 	fixation1: autoDraw = True
+53.6775 	EXP 	New trial (rep=0, index=4): <Trial 4 (4 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.399), 'blank_dur': np.float64(1.228), 'trial_dur': np.float64(1.627), 'thisN': 4, 'thisTrialN': 4, 'thisRepN': 0}>
+53.6906 	INFO 	Keyboard events cleared
+53.6905 	EXP 	fixation1: autoDraw = False
+53.6905 	EXP 	run_a: autoDraw = False
+53.6905 	EXP 	fixation1: autoDraw = False
+53.6905 	EXP 	run_a: height = np.float64(0.2)
+53.6905 	EXP 	run_a: height = np.float64(0.2)
+53.6905 	EXP 	run_a: height = np.float64(0.2)
+53.6905 	EXP 	run_a: text = 'O'
+53.6905 	EXP 	fixation1: text = '+'
+53.6905 	EXP 	run_a: autoDraw = True
+54.0909 	EXP 	run_a: autoDraw = False
+54.0909 	EXP 	fixation1: autoDraw = True
+55.3117 	EXP 	New trial (rep=0, index=5): <Trial 5 (5 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.472), 'blank_dur': np.float64(0.974), 'trial_dur': np.float64(1.446), 'thisN': 5, 'thisTrialN': 5, 'thisRepN': 0}>
+55.3244 	INFO 	Keyboard events cleared
+55.3242 	EXP 	fixation1: autoDraw = False
+55.3242 	EXP 	run_a: autoDraw = False
+55.3242 	EXP 	fixation1: autoDraw = False
+55.3242 	EXP 	run_a: text = 'O'
+55.3242 	EXP 	fixation1: text = '+'
+55.3242 	EXP 	run_a: autoDraw = True
+55.8078 	EXP 	run_a: autoDraw = False
+55.8078 	EXP 	fixation1: autoDraw = True
+56.7778 	EXP 	New trial (rep=0, index=6): <Trial 6 (6 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.332), 'blank_dur': np.float64(1.272), 'trial_dur': np.float64(1.604), 'thisN': 6, 'thisTrialN': 6, 'thisRepN': 0}>
+56.7912 	INFO 	Keyboard events cleared
+56.7911 	EXP 	fixation1: autoDraw = False
+56.7911 	EXP 	run_a: autoDraw = False
+56.7911 	EXP 	fixation1: autoDraw = False
+56.7911 	EXP 	run_a: text = 'O'
+56.7911 	EXP 	fixation1: text = '+'
+56.7911 	EXP 	run_a: autoDraw = True
+57.1244 	EXP 	run_a: autoDraw = False
+57.1244 	EXP 	fixation1: autoDraw = True
+58.3935 	EXP 	New trial (rep=0, index=7): <Trial 7 (7 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.419), 'blank_dur': np.float64(1.096), 'trial_dur': np.float64(1.515), 'thisN': 7, 'thisTrialN': 7, 'thisRepN': 0}>
+58.4069 	INFO 	Keyboard events cleared
+58.4068 	EXP 	fixation1: autoDraw = False
+58.4068 	EXP 	run_a: autoDraw = False
+58.4068 	EXP 	fixation1: autoDraw = False
+58.4068 	EXP 	run_a: text = 'O'
+58.4068 	EXP 	fixation1: text = '+'
+58.4068 	EXP 	run_a: autoDraw = True
+58.8245 	EXP 	run_a: autoDraw = False
+58.8245 	EXP 	fixation1: autoDraw = True
+59.9098 	EXP 	New trial (rep=0, index=8): <Trial 8 (8 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.419), 'blank_dur': np.float64(1.121), 'trial_dur': np.float64(1.54), 'thisN': 8, 'thisTrialN': 8, 'thisRepN': 0}>
+59.9241 	INFO 	Keyboard events cleared
+59.9240 	EXP 	fixation1: autoDraw = False
+59.9240 	EXP 	run_a: autoDraw = False
+59.9240 	EXP 	fixation1: autoDraw = False
+59.9240 	EXP 	run_a: text = 'O'
+59.9240 	EXP 	fixation1: text = '+'
+59.9240 	EXP 	run_a: autoDraw = True
+60.3578 	EXP 	run_a: autoDraw = False
+60.3578 	EXP 	fixation1: autoDraw = True
+61.4807 	EXP 	New trial (rep=0, index=9): <Trial 9 (9 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.35), 'blank_dur': np.float64(1.216), 'trial_dur': np.float64(1.566), 'thisN': 9, 'thisTrialN': 9, 'thisRepN': 0}>
+61.4926 	INFO 	Keyboard events cleared
+61.4925 	EXP 	fixation1: autoDraw = False
+61.4925 	EXP 	run_a: autoDraw = False
+61.4925 	EXP 	fixation1: autoDraw = False
+61.4925 	EXP 	run_a: text = 'O'
+61.4925 	EXP 	fixation1: text = '+'
+61.4925 	EXP 	run_a: autoDraw = True
+61.8567 	EXP 	run_a: autoDraw = False
+61.8567 	EXP 	fixation1: autoDraw = True
+63.0630 	EXP 	New trial (rep=0, index=10): <Trial 10 (10 in rep 0) data={'stimulus': 'X', 'trial_type': 'nogo', 'corrAns': None, 'stim_dur': np.float64(0.488), 'blank_dur': np.float64(1.116), 'trial_dur': np.float64(1.604), 'thisN': 10, 'thisTrialN': 10, 'thisRepN': 0}>
+63.0760 	INFO 	Keyboard events cleared
+63.0758 	EXP 	fixation1: autoDraw = False
+63.0758 	EXP 	run_a: autoDraw = False
+63.0758 	EXP 	fixation1: autoDraw = False
+63.0758 	EXP 	run_a: height = np.float64(0.2)
+63.0758 	EXP 	run_a: height = np.float64(0.2)
+63.0758 	EXP 	run_a: height = np.float64(0.2)
+63.0758 	EXP 	run_a: text = 'X'
+63.0758 	EXP 	fixation1: text = '+'
+63.0758 	EXP 	run_a: autoDraw = True
+63.5744 	EXP 	run_a: autoDraw = False
+63.5744 	EXP 	fixation1: autoDraw = True
+64.6778 	EXP 	New trial (rep=0, index=11): <Trial 11 (11 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.323), 'blank_dur': np.float64(1.342), 'trial_dur': np.float64(1.665), 'thisN': 11, 'thisTrialN': 11, 'thisRepN': 0}>
+64.6911 	INFO 	Keyboard events cleared
+64.6909 	EXP 	fixation1: autoDraw = False
+64.6909 	EXP 	run_a: autoDraw = False
+64.6909 	EXP 	fixation1: autoDraw = False
+64.6909 	EXP 	run_a: height = np.float64(0.2)
+64.6909 	EXP 	run_a: height = np.float64(0.2)
+64.6909 	EXP 	run_a: height = np.float64(0.2)
+64.6909 	EXP 	run_a: text = 'O'
+64.6909 	EXP 	fixation1: text = '+'
+64.6909 	EXP 	run_a: autoDraw = True
+65.0246 	EXP 	run_a: autoDraw = False
+65.0246 	EXP 	fixation1: autoDraw = True
+66.3602 	EXP 	New trial (rep=0, index=12): <Trial 12 (12 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.45), 'blank_dur': np.float64(1.181), 'trial_dur': np.float64(1.631), 'thisN': 12, 'thisTrialN': 12, 'thisRepN': 0}>
+66.3739 	INFO 	Keyboard events cleared
+66.3738 	EXP 	fixation1: autoDraw = False
+66.3738 	EXP 	run_a: autoDraw = False
+66.3738 	EXP 	fixation1: autoDraw = False
+66.3738 	EXP 	run_a: text = 'O'
+66.3738 	EXP 	fixation1: text = '+'
+66.3738 	EXP 	run_a: autoDraw = True
+66.8233 	EXP 	run_a: autoDraw = False
+66.8233 	EXP 	fixation1: autoDraw = True
+67.9956 	EXP 	New trial (rep=0, index=13): <Trial 13 (13 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.368), 'blank_dur': np.float64(1.12), 'trial_dur': np.float64(1.488), 'thisN': 13, 'thisTrialN': 13, 'thisRepN': 0}>
+68.0090 	INFO 	Keyboard events cleared
+68.0089 	EXP 	fixation1: autoDraw = False
+68.0089 	EXP 	run_a: autoDraw = False
+68.0089 	EXP 	fixation1: autoDraw = False
+68.0089 	EXP 	run_a: text = 'O'
+68.0089 	EXP 	fixation1: text = '+'
+68.0089 	EXP 	run_a: autoDraw = True
+68.3899 	EXP 	run_a: autoDraw = False
+68.3899 	EXP 	fixation1: autoDraw = True
+69.5107 	EXP 	New trial (rep=0, index=14): <Trial 14 (14 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.332), 'blank_dur': np.float64(1.069), 'trial_dur': np.float64(1.401), 'thisN': 14, 'thisTrialN': 14, 'thisRepN': 0}>
+69.5231 	INFO 	Keyboard events cleared
+69.5230 	EXP 	fixation1: autoDraw = False
+69.5230 	EXP 	run_a: autoDraw = False
+69.5230 	EXP 	fixation1: autoDraw = False
+69.5230 	EXP 	run_a: text = 'O'
+69.5230 	EXP 	fixation1: text = '+'
+69.5230 	EXP 	run_a: autoDraw = True
+69.8594 	EXP 	run_a: autoDraw = False
+69.8594 	EXP 	fixation1: autoDraw = True
+70.9263 	EXP 	New trial (rep=0, index=15): <Trial 15 (15 in rep 0) data={'stimulus': 'X', 'trial_type': 'nogo', 'corrAns': None, 'stim_dur': np.float64(0.444), 'blank_dur': np.float64(1.172), 'trial_dur': np.float64(1.616), 'thisN': 15, 'thisTrialN': 15, 'thisRepN': 0}>
+70.9402 	INFO 	Keyboard events cleared
+70.9401 	EXP 	fixation1: autoDraw = False
+70.9401 	EXP 	run_a: autoDraw = False
+70.9401 	EXP 	fixation1: autoDraw = False
+70.9401 	EXP 	run_a: height = np.float64(0.2)
+70.9401 	EXP 	run_a: height = np.float64(0.2)
+70.9401 	EXP 	run_a: height = np.float64(0.2)
+70.9401 	EXP 	run_a: text = 'X'
+70.9401 	EXP 	fixation1: text = '+'
+70.9401 	EXP 	run_a: autoDraw = True
+71.3902 	EXP 	run_a: autoDraw = False
+71.3902 	EXP 	fixation1: autoDraw = True
+72.5609 	EXP 	New trial (rep=0, index=16): <Trial 16 (16 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.494), 'blank_dur': np.float64(1.135), 'trial_dur': np.float64(1.629), 'thisN': 16, 'thisTrialN': 16, 'thisRepN': 0}>
+72.5735 	INFO 	Keyboard events cleared
+72.5733 	EXP 	fixation1: autoDraw = False
+72.5733 	EXP 	run_a: autoDraw = False
+72.5733 	EXP 	fixation1: autoDraw = False
+72.5733 	EXP 	run_a: height = np.float64(0.2)
+72.5733 	EXP 	run_a: height = np.float64(0.2)
+72.5733 	EXP 	run_a: height = np.float64(0.2)
+72.5733 	EXP 	run_a: text = 'O'
+72.5733 	EXP 	fixation1: text = '+'
+72.5733 	EXP 	run_a: autoDraw = True
+73.0730 	EXP 	run_a: autoDraw = False
+73.0730 	EXP 	fixation1: autoDraw = True
+74.2092 	EXP 	New trial (rep=0, index=17): <Trial 17 (17 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.402), 'blank_dur': np.float64(1.03), 'trial_dur': np.float64(1.432), 'thisN': 17, 'thisTrialN': 17, 'thisRepN': 0}>
+74.2231 	INFO 	Keyboard events cleared
+74.2230 	EXP 	fixation1: autoDraw = False
+74.2230 	EXP 	run_a: autoDraw = False
+74.2230 	EXP 	fixation1: autoDraw = False
+74.2230 	EXP 	run_a: text = 'O'
+74.2230 	EXP 	fixation1: text = '+'
+74.2230 	EXP 	run_a: autoDraw = True
+74.6398 	EXP 	run_a: autoDraw = False
+74.6398 	EXP 	fixation1: autoDraw = True
+75.6592 	EXP 	New trial (rep=0, index=18): <Trial 18 (18 in rep 0) data={'stimulus': 'X', 'trial_type': 'nogo', 'corrAns': None, 'stim_dur': np.float64(0.425), 'blank_dur': np.float64(1.228), 'trial_dur': np.float64(1.653), 'thisN': 18, 'thisTrialN': 18, 'thisRepN': 0}>
+75.6734 	INFO 	Keyboard events cleared
+75.6733 	EXP 	fixation1: autoDraw = False
+75.6733 	EXP 	run_a: autoDraw = False
+75.6733 	EXP 	fixation1: autoDraw = False
+75.6733 	EXP 	run_a: height = np.float64(0.2)
+75.6733 	EXP 	run_a: height = np.float64(0.2)
+75.6733 	EXP 	run_a: height = np.float64(0.2)
+75.6733 	EXP 	run_a: text = 'X'
+75.6733 	EXP 	fixation1: text = '+'
+75.6733 	EXP 	run_a: autoDraw = True
+76.1063 	EXP 	run_a: autoDraw = False
+76.1063 	EXP 	fixation1: autoDraw = True
+77.3269 	EXP 	New trial (rep=0, index=19): <Trial 19 (19 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.402), 'blank_dur': np.float64(1.058), 'trial_dur': np.float64(1.46), 'thisN': 19, 'thisTrialN': 19, 'thisRepN': 0}>
+77.3405 	INFO 	Keyboard events cleared
+77.3403 	EXP 	fixation1: autoDraw = False
+77.3403 	EXP 	run_a: autoDraw = False
+77.3403 	EXP 	fixation1: autoDraw = False
+77.3403 	EXP 	run_a: height = np.float64(0.2)
+77.3403 	EXP 	run_a: height = np.float64(0.2)
+77.3403 	EXP 	run_a: height = np.float64(0.2)
+77.3403 	EXP 	run_a: text = 'O'
+77.3403 	EXP 	fixation1: text = '+'
+77.3403 	EXP 	run_a: autoDraw = True
+77.7561 	EXP 	run_a: autoDraw = False
+77.7561 	EXP 	fixation1: autoDraw = True
+78.8109 	EXP 	New trial (rep=0, index=20): <Trial 20 (20 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.375), 'blank_dur': np.float64(1.073), 'trial_dur': np.float64(1.448), 'thisN': 20, 'thisTrialN': 20, 'thisRepN': 0}>
+78.8239 	INFO 	Keyboard events cleared
+78.8238 	EXP 	fixation1: autoDraw = False
+78.8238 	EXP 	run_a: autoDraw = False
+78.8238 	EXP 	fixation1: autoDraw = False
+78.8238 	EXP 	run_a: text = 'O'
+78.8238 	EXP 	fixation1: text = '+'
+78.8238 	EXP 	run_a: autoDraw = True
+79.2063 	EXP 	run_a: autoDraw = False
+79.2063 	EXP 	fixation1: autoDraw = True
+79.4928 	EXP 	Device response: <KeyPress from None: t=79.4789353000233, value=space, duration=None>
+79.4936 	DATA 	Keypress: space
+79.5930 	EXP 	Device response: <KeyPress from None: t=79.4789353000233, value=space, duration=0.10463139996863902>
+80.2766 	EXP 	New trial (rep=0, index=21): <Trial 21 (21 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.491), 'blank_dur': np.float64(1.186), 'trial_dur': np.float64(1.677), 'thisN': 21, 'thisTrialN': 21, 'thisRepN': 0}>
+80.2892 	INFO 	Keyboard events cleared
+80.2891 	EXP 	fixation1: autoDraw = False
+80.2891 	EXP 	run_a: autoDraw = False
+80.2891 	EXP 	fixation1: autoDraw = False
+80.2891 	EXP 	run_a: text = 'O'
+80.2891 	EXP 	fixation1: text = '+'
+80.2891 	EXP 	run_a: autoDraw = True
+80.6097 	EXP 	Device response: <KeyPress from None: t=80.60316759999841, value=space, duration=None>
+80.6104 	DATA 	Keypress: space
+80.6627 	EXP 	Device response: <KeyPress from None: t=80.60316759999841, value=space, duration=0.05549199995584786>
+80.7895 	EXP 	run_a: autoDraw = False
+80.7895 	EXP 	fixation1: autoDraw = True
+81.9757 	EXP 	New trial (rep=0, index=22): <Trial 22 (22 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.484), 'blank_dur': np.float64(1.096), 'trial_dur': np.float64(1.58), 'thisN': 22, 'thisTrialN': 22, 'thisRepN': 0}>
+81.9896 	INFO 	Keyboard events cleared
+81.9894 	EXP 	fixation1: autoDraw = False
+81.9894 	EXP 	run_a: autoDraw = False
+81.9894 	EXP 	fixation1: autoDraw = False
+81.9894 	EXP 	run_a: text = 'O'
+81.9894 	EXP 	fixation1: text = '+'
+81.9894 	EXP 	run_a: autoDraw = True
+82.3277 	DATA 	Keypress: space
+82.3428 	EXP 	Device response: <KeyPress from None: t=82.32727989996783, value=space, duration=None>
+82.4105 	EXP 	Device response: <KeyPress from None: t=82.32727989996783, value=space, duration=0.07971550000365824>
+82.4728 	EXP 	run_a: autoDraw = False
+82.4728 	EXP 	fixation1: autoDraw = True
+83.5599 	EXP 	New trial (rep=0, index=23): <Trial 23 (23 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.398), 'blank_dur': np.float64(1.036), 'trial_dur': np.float64(1.434), 'thisN': 23, 'thisTrialN': 23, 'thisRepN': 0}>
+83.5725 	INFO 	Keyboard events cleared
+83.5724 	EXP 	fixation1: autoDraw = False
+83.5724 	EXP 	run_a: autoDraw = False
+83.5724 	EXP 	fixation1: autoDraw = False
+83.5724 	EXP 	run_a: text = 'O'
+83.5724 	EXP 	fixation1: text = '+'
+83.5724 	EXP 	run_a: autoDraw = True
+83.9076 	EXP 	Device response: <KeyPress from None: t=83.89392329996917, value=space, duration=None>
+83.9081 	DATA 	Keypress: space
+83.9727 	EXP 	run_a: autoDraw = False
+83.9727 	EXP 	fixation1: autoDraw = True
+83.9765 	EXP 	Device response: <KeyPress from None: t=83.89392329996917, value=space, duration=0.06846039998345077>
+85.0104 	EXP 	New trial (rep=0, index=24): <Trial 24 (24 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.373), 'blank_dur': np.float64(1.323), 'trial_dur': np.float64(1.696), 'thisN': 24, 'thisTrialN': 24, 'thisRepN': 0}>
+85.0230 	INFO 	Keyboard events cleared
+85.0229 	EXP 	fixation1: autoDraw = False
+85.0229 	EXP 	run_a: autoDraw = False
+85.0229 	EXP 	fixation1: autoDraw = False
+85.0229 	EXP 	run_a: text = 'O'
+85.0229 	EXP 	fixation1: text = '+'
+85.0229 	EXP 	run_a: autoDraw = True
+85.4060 	EXP 	run_a: autoDraw = False
+85.4060 	EXP 	fixation1: autoDraw = True
+85.5625 	EXP 	Device response: <KeyPress from None: t=85.55824379995465, value=space, duration=None>
+85.5635 	DATA 	Keypress: space
+85.6115 	EXP 	Device response: <KeyPress from None: t=85.55824379995465, value=space, duration=0.04127769998740405>
+86.7255 	EXP 	New trial (rep=0, index=25): <Trial 25 (25 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.461), 'blank_dur': np.float64(1.011), 'trial_dur': np.float64(1.472), 'thisN': 25, 'thisTrialN': 25, 'thisRepN': 0}>
+86.7395 	INFO 	Keyboard events cleared
+86.7394 	EXP 	fixation1: autoDraw = False
+86.7394 	EXP 	run_a: autoDraw = False
+86.7394 	EXP 	fixation1: autoDraw = False
+86.7394 	EXP 	run_a: text = 'O'
+86.7394 	EXP 	fixation1: text = '+'
+86.7394 	EXP 	run_a: autoDraw = True
+87.0589 	EXP 	Device response: <KeyPress from None: t=87.0443324999651, value=space, duration=None>
+87.0596 	DATA 	Keypress: space
+87.1272 	EXP 	Device response: <KeyPress from None: t=87.0443324999651, value=space, duration=0.07874799997080117>
+87.2061 	EXP 	run_a: autoDraw = False
+87.2061 	EXP 	fixation1: autoDraw = True
+88.2094 	EXP 	New trial (rep=0, index=26): <Trial 26 (26 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.348), 'blank_dur': np.float64(1.222), 'trial_dur': np.float64(1.57), 'thisN': 26, 'thisTrialN': 26, 'thisRepN': 0}>
+88.2223 	INFO 	Keyboard events cleared
+88.2222 	EXP 	fixation1: autoDraw = False
+88.2222 	EXP 	run_a: autoDraw = False
+88.2222 	EXP 	fixation1: autoDraw = False
+88.2222 	EXP 	run_a: text = 'O'
+88.2222 	EXP 	fixation1: text = '+'
+88.2222 	EXP 	run_a: autoDraw = True
+88.5437 	EXP 	Device response: <KeyPress from None: t=88.53805019997526, value=space, duration=None>
+88.5448 	DATA 	Keypress: space
+88.5723 	EXP 	run_a: autoDraw = False
+88.5723 	EXP 	fixation1: autoDraw = True
+88.5927 	EXP 	Device response: <KeyPress from None: t=88.53805019997526, value=space, duration=0.05150209995917976>
+89.7924 	EXP 	New trial (rep=0, index=27): <Trial 27 (27 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.316), 'blank_dur': np.float64(1.304), 'trial_dur': np.float64(1.62), 'thisN': 27, 'thisTrialN': 27, 'thisRepN': 0}>
+89.8062 	INFO 	Keyboard events cleared
+89.8061 	EXP 	fixation1: autoDraw = False
+89.8061 	EXP 	run_a: autoDraw = False
+89.8061 	EXP 	fixation1: autoDraw = False
+89.8061 	EXP 	run_a: text = 'O'
+89.8061 	EXP 	fixation1: text = '+'
+89.8061 	EXP 	run_a: autoDraw = True
+90.1218 	EXP 	run_a: autoDraw = False
+90.1218 	EXP 	fixation1: autoDraw = True
+90.1421 	EXP 	Device response: <KeyPress from None: t=90.14052789995912, value=space, duration=None>
+90.1428 	DATA 	Keypress: space
+90.2102 	EXP 	Device response: <KeyPress from None: t=90.14052789995912, value=space, duration=0.06476430001202971>
+91.4253 	EXP 	New trial (rep=0, index=28): <Trial 28 (28 in rep 0) data={'stimulus': 'X', 'trial_type': 'nogo', 'corrAns': None, 'stim_dur': np.float64(0.463), 'blank_dur': np.float64(1.23), 'trial_dur': np.float64(1.693), 'thisN': 28, 'thisTrialN': 28, 'thisRepN': 0}>
+91.4403 	INFO 	Keyboard events cleared
+91.4402 	EXP 	fixation1: autoDraw = False
+91.4402 	EXP 	run_a: autoDraw = False
+91.4402 	EXP 	fixation1: autoDraw = False
+91.4402 	EXP 	run_a: height = np.float64(0.2)
+91.4402 	EXP 	run_a: height = np.float64(0.2)
+91.4402 	EXP 	run_a: height = np.float64(0.2)
+91.4402 	EXP 	run_a: text = 'X'
+91.4402 	EXP 	fixation1: text = '+'
+91.4402 	EXP 	run_a: autoDraw = True
+91.9057 	EXP 	run_a: autoDraw = False
+91.9057 	EXP 	fixation1: autoDraw = True
+93.1257 	EXP 	New trial (rep=0, index=29): <Trial 29 (29 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.407), 'blank_dur': np.float64(1.031), 'trial_dur': np.float64(1.438), 'thisN': 29, 'thisTrialN': 29, 'thisRepN': 0}>
+93.1391 	INFO 	Keyboard events cleared
+93.1390 	EXP 	fixation1: autoDraw = False
+93.1390 	EXP 	run_a: autoDraw = False
+93.1390 	EXP 	fixation1: autoDraw = False
+93.1390 	EXP 	run_a: height = np.float64(0.2)
+93.1390 	EXP 	run_a: height = np.float64(0.2)
+93.1390 	EXP 	run_a: height = np.float64(0.2)
+93.1390 	EXP 	run_a: text = 'O'
+93.1390 	EXP 	fixation1: text = '+'
+93.1390 	EXP 	run_a: autoDraw = True
+93.4596 	EXP 	Device response: <KeyPress from None: t=93.44984519993886, value=space, duration=None>
+93.4604 	DATA 	Keypress: space
+93.5426 	EXP 	Device response: <KeyPress from None: t=93.44984519993886, value=space, duration=0.08375690004322678>
+93.5558 	EXP 	run_a: autoDraw = False
+93.5558 	EXP 	fixation1: autoDraw = True
+94.5758 	EXP 	New trial (rep=0, index=30): <Trial 30 (30 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.432), 'blank_dur': np.float64(1.252), 'trial_dur': np.float64(1.684), 'thisN': 30, 'thisTrialN': 30, 'thisRepN': 0}>
+94.5885 	INFO 	Keyboard events cleared
+94.5884 	EXP 	fixation1: autoDraw = False
+94.5884 	EXP 	run_a: autoDraw = False
+94.5884 	EXP 	fixation1: autoDraw = False
+94.5884 	EXP 	run_a: text = 'O'
+94.5884 	EXP 	fixation1: text = '+'
+94.5884 	EXP 	run_a: autoDraw = True
+94.9418 	EXP 	Device response: <KeyPress from None: t=94.927997999941, value=space, duration=None>
+94.9425 	DATA 	Keypress: space
+94.9934 	EXP 	Device response: <KeyPress from None: t=94.927997999941, value=space, duration=0.061318800086155534>
+95.0220 	EXP 	run_a: autoDraw = False
+95.0220 	EXP 	fixation1: autoDraw = True
+96.2752 	EXP 	New trial (rep=0, index=31): <Trial 31 (31 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.333), 'blank_dur': np.float64(1.225), 'trial_dur': np.float64(1.558), 'thisN': 31, 'thisTrialN': 31, 'thisRepN': 0}>
+96.2887 	INFO 	Keyboard events cleared
+96.2886 	EXP 	fixation1: autoDraw = False
+96.2886 	EXP 	run_a: autoDraw = False
+96.2886 	EXP 	fixation1: autoDraw = False
+96.2886 	EXP 	run_a: text = 'O'
+96.2886 	EXP 	fixation1: text = '+'
+96.2886 	EXP 	run_a: autoDraw = True
+96.5754 	EXP 	Device response: <KeyPress from None: t=96.56885799998417, value=space, duration=None>
+96.5761 	DATA 	Keypress: space
+96.6217 	EXP 	run_a: autoDraw = False
+96.6217 	EXP 	fixation1: autoDraw = True
+96.6587 	EXP 	Device response: <KeyPress from None: t=96.56885799998417, value=space, duration=0.07569379999767989>
+97.8423 	EXP 	New trial (rep=0, index=32): <Trial 32 (32 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.421), 'blank_dur': np.float64(1.268), 'trial_dur': np.float64(1.689), 'thisN': 32, 'thisTrialN': 32, 'thisRepN': 0}>
+97.8562 	INFO 	Keyboard events cleared
+97.8560 	EXP 	fixation1: autoDraw = False
+97.8560 	EXP 	run_a: autoDraw = False
+97.8560 	EXP 	fixation1: autoDraw = False
+97.8560 	EXP 	run_a: text = 'O'
+97.8560 	EXP 	fixation1: text = '+'
+97.8560 	EXP 	run_a: autoDraw = True
+98.1756 	EXP 	Device response: <KeyPress from None: t=98.17435839993414, value=space, duration=None>
+98.1765 	DATA 	Keypress: space
+98.2596 	EXP 	Device response: <KeyPress from None: t=98.17435839993414, value=space, duration=0.07313180004712194>
+98.2890 	EXP 	run_a: autoDraw = False
+98.2890 	EXP 	fixation1: autoDraw = True
+99.5436 	EXP 	New trial (rep=0, index=33): <Trial 33 (33 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.486), 'blank_dur': np.float64(1.141), 'trial_dur': np.float64(1.627), 'thisN': 33, 'thisTrialN': 33, 'thisRepN': 0}>
+99.5561 	INFO 	Keyboard events cleared
+99.5560 	EXP 	fixation1: autoDraw = False
+99.5560 	EXP 	run_a: autoDraw = False
+99.5560 	EXP 	fixation1: autoDraw = False
+99.5560 	EXP 	run_a: text = 'O'
+99.5560 	EXP 	fixation1: text = '+'
+99.5560 	EXP 	run_a: autoDraw = True
+99.8915 	EXP 	Device response: <KeyPress from None: t=99.88073209999129, value=space, duration=None>
+99.8923 	DATA 	Keypress: space
+99.9620 	EXP 	Device response: <KeyPress from None: t=99.88073209999129, value=space, duration=0.080538299982436>
+100.0550 	EXP 	run_a: autoDraw = False
+100.0550 	EXP 	fixation1: autoDraw = True
+101.1916 	EXP 	New trial (rep=0, index=34): <Trial 34 (34 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.438), 'blank_dur': np.float64(1.176), 'trial_dur': np.float64(1.614), 'thisN': 34, 'thisTrialN': 34, 'thisRepN': 0}>
+101.2051 	INFO 	Keyboard events cleared
+101.2050 	EXP 	fixation1: autoDraw = False
+101.2050 	EXP 	run_a: autoDraw = False
+101.2050 	EXP 	fixation1: autoDraw = False
+101.2050 	EXP 	run_a: text = 'O'
+101.2050 	EXP 	fixation1: text = '+'
+101.2050 	EXP 	run_a: autoDraw = True
+101.5414 	EXP 	Device response: <KeyPress from None: t=101.52596739993896, value=space, duration=None>
+101.5421 	DATA 	Keypress: space
+101.6089 	EXP 	Device response: <KeyPress from None: t=101.52596739993896, value=space, duration=0.08130010007880628>
+101.6560 	EXP 	run_a: autoDraw = False
+101.6560 	EXP 	fixation1: autoDraw = True
+102.8253 	EXP 	New trial (rep=0, index=35): <Trial 35 (35 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.38), 'blank_dur': np.float64(1.222), 'trial_dur': np.float64(1.602), 'thisN': 35, 'thisTrialN': 35, 'thisRepN': 0}>
+102.8385 	INFO 	Keyboard events cleared
+102.8384 	EXP 	fixation1: autoDraw = False
+102.8384 	EXP 	run_a: autoDraw = False
+102.8384 	EXP 	fixation1: autoDraw = False
+102.8384 	EXP 	run_a: text = 'O'
+102.8384 	EXP 	fixation1: text = '+'
+102.8384 	EXP 	run_a: autoDraw = True
+103.1595 	DATA 	Keypress: space
+103.1752 	EXP 	Device response: <KeyPress from None: t=103.15885829995386, value=space, duration=None>
+103.2214 	EXP 	run_a: autoDraw = False
+103.2214 	EXP 	fixation1: autoDraw = True
+103.2581 	EXP 	Device response: <KeyPress from None: t=103.15885829995386, value=space, duration=0.08501939999405295>
+104.4413 	EXP 	New trial (rep=0, index=36): <Trial 36 (36 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.375), 'blank_dur': np.float64(1.295), 'trial_dur': np.float64(1.67), 'thisN': 36, 'thisTrialN': 36, 'thisRepN': 0}>
+104.4546 	INFO 	Keyboard events cleared
+104.4544 	EXP 	fixation1: autoDraw = False
+104.4544 	EXP 	run_a: autoDraw = False
+104.4544 	EXP 	fixation1: autoDraw = False
+104.4544 	EXP 	run_a: text = 'O'
+104.4544 	EXP 	fixation1: text = '+'
+104.4544 	EXP 	run_a: autoDraw = True
+104.7915 	EXP 	Device response: <KeyPress from None: t=104.78398529998958, value=space, duration=None>
+104.7922 	DATA 	Keypress: space
+104.8381 	EXP 	run_a: autoDraw = False
+104.8381 	EXP 	fixation1: autoDraw = True
+104.8919 	EXP 	Device response: <KeyPress from None: t=104.78398529998958, value=space, duration=0.09132709994446486>
+106.1243 	EXP 	New trial (rep=0, index=37): <Trial 37 (37 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.39), 'blank_dur': np.float64(1.084), 'trial_dur': np.float64(1.474), 'thisN': 37, 'thisTrialN': 37, 'thisRepN': 0}>
+106.1376 	INFO 	Keyboard events cleared
+106.1375 	EXP 	fixation1: autoDraw = False
+106.1375 	EXP 	run_a: autoDraw = False
+106.1375 	EXP 	fixation1: autoDraw = False
+106.1375 	EXP 	run_a: text = 'O'
+106.1375 	EXP 	fixation1: text = '+'
+106.1375 	EXP 	run_a: autoDraw = True
+106.4749 	EXP 	Device response: <KeyPress from None: t=106.46784139994998, value=space, duration=None>
+106.4757 	DATA 	Keypress: space
+106.5383 	EXP 	run_a: autoDraw = False
+106.5383 	EXP 	fixation1: autoDraw = True
+106.5749 	EXP 	Device response: <KeyPress from None: t=106.46784139994998, value=space, duration=0.10472190007567406>
+107.6093 	EXP 	New trial (rep=0, index=38): <Trial 38 (38 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.313), 'blank_dur': np.float64(1.093), 'trial_dur': np.float64(1.406), 'thisN': 38, 'thisTrialN': 38, 'thisRepN': 0}>
+107.6224 	INFO 	Keyboard events cleared
+107.6223 	EXP 	fixation1: autoDraw = False
+107.6223 	EXP 	run_a: autoDraw = False
+107.6223 	EXP 	fixation1: autoDraw = False
+107.6223 	EXP 	run_a: text = 'O'
+107.6223 	EXP 	fixation1: text = '+'
+107.6223 	EXP 	run_a: autoDraw = True
+107.9388 	EXP 	run_a: autoDraw = False
+107.9388 	EXP 	fixation1: autoDraw = True
+107.9749 	EXP 	Device response: <KeyPress from None: t=107.96579769998789, value=space, duration=None>
+107.9757 	DATA 	Keypress: space
+108.0751 	EXP 	Device response: <KeyPress from None: t=107.96579769998789, value=space, duration=0.10734520002733916>
+109.0248 	EXP 	New trial (rep=0, index=39): <Trial 39 (39 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.411), 'blank_dur': np.float64(1.166), 'trial_dur': np.float64(1.577), 'thisN': 39, 'thisTrialN': 39, 'thisRepN': 0}>
+109.0379 	INFO 	Keyboard events cleared
+109.0378 	EXP 	fixation1: autoDraw = False
+109.0378 	EXP 	run_a: autoDraw = False
+109.0378 	EXP 	fixation1: autoDraw = False
+109.0378 	EXP 	run_a: text = 'O'
+109.0378 	EXP 	fixation1: text = '+'
+109.0378 	EXP 	run_a: autoDraw = True
+109.4542 	EXP 	run_a: autoDraw = False
+109.4542 	EXP 	fixation1: autoDraw = True
+109.5085 	EXP 	Device response: <KeyPress from None: t=109.50693329994101, value=space, duration=None>
+109.5092 	DATA 	Keypress: space
+109.5587 	EXP 	Device response: <KeyPress from None: t=109.50693329994101, value=space, duration=0.050538600073195994>
+110.6079 	EXP 	New trial (rep=0, index=40): <Trial 40 (40 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.301), 'blank_dur': np.float64(1.311), 'trial_dur': np.float64(1.612), 'thisN': 40, 'thisTrialN': 40, 'thisRepN': 0}>
+110.6219 	INFO 	Keyboard events cleared
+110.6216 	EXP 	fixation1: autoDraw = False
+110.6216 	EXP 	run_a: autoDraw = False
+110.6216 	EXP 	fixation1: autoDraw = False
+110.6216 	EXP 	run_a: text = 'O'
+110.6216 	EXP 	fixation1: text = '+'
+110.6216 	EXP 	run_a: autoDraw = True
+110.9213 	EXP 	fixation1: autoDraw = True
+110.9378 	EXP 	run_a: autoDraw = False
+110.9578 	EXP 	Device response: <KeyPress from None: t=110.94230360002257, value=space, duration=None>
+110.9585 	DATA 	Keypress: space
+111.0271 	EXP 	Device response: <KeyPress from None: t=110.94230360002257, value=space, duration=0.08391889999620616>
+112.2241 	EXP 	New trial (rep=0, index=41): <Trial 41 (41 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.312), 'blank_dur': np.float64(1.108), 'trial_dur': np.float64(1.42), 'thisN': 41, 'thisTrialN': 41, 'thisRepN': 0}>
+112.2373 	INFO 	Keyboard events cleared
+112.2372 	EXP 	fixation1: autoDraw = False
+112.2372 	EXP 	run_a: autoDraw = False
+112.2372 	EXP 	fixation1: autoDraw = False
+112.2372 	EXP 	run_a: text = 'O'
+112.2372 	EXP 	fixation1: text = '+'
+112.2372 	EXP 	run_a: autoDraw = True
+112.5556 	EXP 	run_a: autoDraw = False
+112.5556 	EXP 	fixation1: autoDraw = True
+112.5778 	EXP 	Device response: <KeyPress from None: t=112.57190280000214, value=space, duration=None>
+112.5788 	DATA 	Keypress: space
+112.6582 	EXP 	Device response: <KeyPress from None: t=112.57190280000214, value=space, duration=0.07959700003266335>
+113.6604 	EXP 	New trial (rep=0, index=42): <Trial 42 (42 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.306), 'blank_dur': np.float64(1.193), 'trial_dur': np.float64(1.499), 'thisN': 42, 'thisTrialN': 42, 'thisRepN': 0}>
+113.6718 	INFO 	Keyboard events cleared
+113.6717 	EXP 	fixation1: autoDraw = False
+113.6717 	EXP 	run_a: autoDraw = False
+113.6717 	EXP 	fixation1: autoDraw = False
+113.6717 	EXP 	run_a: text = 'O'
+113.6717 	EXP 	fixation1: text = '+'
+113.6717 	EXP 	run_a: autoDraw = True
+113.9621 	EXP 	Device response: <KeyPress from None: t=113.96170079999138, value=space, duration=None>
+113.9632 	DATA 	Keypress: space
+113.9880 	EXP 	run_a: autoDraw = False
+113.9880 	EXP 	fixation1: autoDraw = True
+114.0412 	EXP 	Device response: <KeyPress from None: t=113.96170079999138, value=space, duration=0.06391849997453392>
+115.1742 	EXP 	New trial (rep=0, index=43): <Trial 43 (43 in rep 0) data={'stimulus': 'X', 'trial_type': 'nogo', 'corrAns': None, 'stim_dur': np.float64(0.403), 'blank_dur': np.float64(1.081), 'trial_dur': np.float64(1.484), 'thisN': 43, 'thisTrialN': 43, 'thisRepN': 0}>
+115.1889 	INFO 	Keyboard events cleared
+115.1888 	EXP 	fixation1: autoDraw = False
+115.1888 	EXP 	run_a: autoDraw = False
+115.1888 	EXP 	fixation1: autoDraw = False
+115.1888 	EXP 	run_a: height = np.float64(0.2)
+115.1888 	EXP 	run_a: height = np.float64(0.2)
+115.1888 	EXP 	run_a: height = np.float64(0.2)
+115.1888 	EXP 	run_a: text = 'X'
+115.1888 	EXP 	fixation1: text = '+'
+115.1888 	EXP 	run_a: autoDraw = True
+115.6052 	EXP 	run_a: autoDraw = False
+115.6052 	EXP 	fixation1: autoDraw = True
+116.6746 	EXP 	New trial (rep=0, index=44): <Trial 44 (44 in rep 0) data={'stimulus': 'X', 'trial_type': 'nogo', 'corrAns': None, 'stim_dur': np.float64(0.397), 'blank_dur': np.float64(1.165), 'trial_dur': np.float64(1.562), 'thisN': 44, 'thisTrialN': 44, 'thisRepN': 0}>
+116.6887 	INFO 	Keyboard events cleared
+116.6886 	EXP 	fixation1: autoDraw = False
+116.6886 	EXP 	run_a: autoDraw = False
+116.6886 	EXP 	fixation1: autoDraw = False
+116.6886 	EXP 	run_a: text = 'X'
+116.6886 	EXP 	fixation1: text = '+'
+116.6886 	EXP 	run_a: autoDraw = True
+117.0879 	EXP 	run_a: autoDraw = False
+117.0879 	EXP 	fixation1: autoDraw = True
+118.2432 	EXP 	New trial (rep=0, index=45): <Trial 45 (45 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.445), 'blank_dur': np.float64(1.22), 'trial_dur': np.float64(1.665), 'thisN': 45, 'thisTrialN': 45, 'thisRepN': 0}>
+118.2553 	INFO 	Keyboard events cleared
+118.2551 	EXP 	fixation1: autoDraw = False
+118.2551 	EXP 	run_a: autoDraw = False
+118.2551 	EXP 	fixation1: autoDraw = False
+118.2551 	EXP 	run_a: height = np.float64(0.2)
+118.2551 	EXP 	run_a: height = np.float64(0.2)
+118.2551 	EXP 	run_a: height = np.float64(0.2)
+118.2551 	EXP 	run_a: text = 'O'
+118.2551 	EXP 	fixation1: text = '+'
+118.2551 	EXP 	run_a: autoDraw = True
+118.6427 	EXP 	Device response: <KeyPress from None: t=118.6284584000241, value=space, duration=None>
+118.6438 	DATA 	Keypress: space
+118.7039 	EXP 	run_a: autoDraw = False
+118.7039 	EXP 	fixation1: autoDraw = True
+118.7243 	EXP 	Device response: <KeyPress from None: t=118.6284584000241, value=space, duration=0.08939689991530031>
+119.9249 	EXP 	New trial (rep=0, index=46): <Trial 46 (46 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.415), 'blank_dur': np.float64(1.058), 'trial_dur': np.float64(1.473), 'thisN': 46, 'thisTrialN': 46, 'thisRepN': 0}>
+119.9370 	INFO 	Keyboard events cleared
+119.9369 	EXP 	fixation1: autoDraw = False
+119.9369 	EXP 	run_a: autoDraw = False
+119.9369 	EXP 	fixation1: autoDraw = False
+119.9369 	EXP 	run_a: text = 'O'
+119.9369 	EXP 	fixation1: text = '+'
+119.9369 	EXP 	run_a: autoDraw = True
+120.2749 	EXP 	Device response: <KeyPress from None: t=120.27297719998751, value=space, duration=None>
+120.2757 	DATA 	Keypress: space
+120.3554 	EXP 	run_a: autoDraw = False
+120.3554 	EXP 	fixation1: autoDraw = True
+120.4409 	EXP 	Device response: <KeyPress from None: t=120.27297719998751, value=space, duration=0.15135139995254576>
+121.4071 	EXP 	New trial (rep=0, index=47): <Trial 47 (47 in rep 0) data={'stimulus': 'X', 'trial_type': 'nogo', 'corrAns': None, 'stim_dur': np.float64(0.395), 'blank_dur': np.float64(1.127), 'trial_dur': np.float64(1.522), 'thisN': 47, 'thisTrialN': 47, 'thisRepN': 0}>
+121.4208 	INFO 	Keyboard events cleared
+121.4207 	EXP 	fixation1: autoDraw = False
+121.4207 	EXP 	run_a: autoDraw = False
+121.4207 	EXP 	fixation1: autoDraw = False
+121.4207 	EXP 	run_a: height = np.float64(0.2)
+121.4207 	EXP 	run_a: height = np.float64(0.2)
+121.4207 	EXP 	run_a: height = np.float64(0.2)
+121.4207 	EXP 	run_a: text = 'X'
+121.4207 	EXP 	fixation1: text = '+'
+121.4207 	EXP 	run_a: autoDraw = True
+121.8206 	EXP 	run_a: autoDraw = False
+121.8206 	EXP 	fixation1: autoDraw = True
+122.9406 	EXP 	New trial (rep=0, index=48): <Trial 48 (48 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.319), 'blank_dur': np.float64(1.279), 'trial_dur': np.float64(1.598), 'thisN': 48, 'thisTrialN': 48, 'thisRepN': 0}>
+122.9539 	INFO 	Keyboard events cleared
+122.9538 	EXP 	fixation1: autoDraw = False
+122.9538 	EXP 	run_a: autoDraw = False
+122.9538 	EXP 	fixation1: autoDraw = False
+122.9538 	EXP 	run_a: height = np.float64(0.2)
+122.9538 	EXP 	run_a: height = np.float64(0.2)
+122.9538 	EXP 	run_a: height = np.float64(0.2)
+122.9538 	EXP 	run_a: text = 'O'
+122.9538 	EXP 	fixation1: text = '+'
+122.9538 	EXP 	run_a: autoDraw = True
+123.2580 	EXP 	Device response: <KeyPress from None: t=123.25179020001087, value=space, duration=None>
+123.2587 	DATA 	Keypress: space
+123.2892 	EXP 	run_a: autoDraw = False
+123.2892 	EXP 	fixation1: autoDraw = True
+123.3735 	EXP 	Device response: <KeyPress from None: t=123.25179020001087, value=space, duration=0.11103839997667819>
+124.5570 	EXP 	New trial (rep=0, index=49): <Trial 49 (49 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.371), 'blank_dur': np.float64(1.152), 'trial_dur': np.float64(1.523), 'thisN': 49, 'thisTrialN': 49, 'thisRepN': 0}>
+124.5704 	INFO 	Keyboard events cleared
+124.5703 	EXP 	fixation1: autoDraw = False
+124.5703 	EXP 	run_a: autoDraw = False
+124.5703 	EXP 	fixation1: autoDraw = False
+124.5703 	EXP 	run_a: text = 'O'
+124.5703 	EXP 	fixation1: text = '+'
+124.5703 	EXP 	run_a: autoDraw = True
+124.9238 	EXP 	Device response: <KeyPress from None: t=124.9158366000047, value=space, duration=None>
+124.9247 	DATA 	Keypress: space
+124.9544 	EXP 	run_a: autoDraw = False
+124.9544 	EXP 	fixation1: autoDraw = True
+125.0261 	EXP 	Device response: <KeyPress from None: t=124.9158366000047, value=space, duration=0.10208909993525594>
+126.1070 	EXP 	New trial (rep=0, index=50): <Trial 50 (50 in rep 0) data={'stimulus': 'X', 'trial_type': 'nogo', 'corrAns': None, 'stim_dur': np.float64(0.473), 'blank_dur': np.float64(0.943), 'trial_dur': np.float64(1.416), 'thisN': 50, 'thisTrialN': 50, 'thisRepN': 0}>
+126.1205 	INFO 	Keyboard events cleared
+126.1204 	EXP 	fixation1: autoDraw = False
+126.1204 	EXP 	run_a: autoDraw = False
+126.1204 	EXP 	fixation1: autoDraw = False
+126.1204 	EXP 	run_a: height = np.float64(0.2)
+126.1204 	EXP 	run_a: height = np.float64(0.2)
+126.1204 	EXP 	run_a: height = np.float64(0.2)
+126.1204 	EXP 	run_a: text = 'X'
+126.1204 	EXP 	fixation1: text = '+'
+126.1204 	EXP 	run_a: autoDraw = True
+126.6051 	EXP 	run_a: autoDraw = False
+126.6051 	EXP 	fixation1: autoDraw = True
+127.5400 	EXP 	New trial (rep=0, index=51): <Trial 51 (51 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.431), 'blank_dur': np.float64(1.163), 'trial_dur': np.float64(1.594), 'thisN': 51, 'thisTrialN': 51, 'thisRepN': 0}>
+127.5535 	INFO 	Keyboard events cleared
+127.5534 	EXP 	fixation1: autoDraw = False
+127.5534 	EXP 	run_a: autoDraw = False
+127.5534 	EXP 	fixation1: autoDraw = False
+127.5534 	EXP 	run_a: height = np.float64(0.2)
+127.5534 	EXP 	run_a: height = np.float64(0.2)
+127.5534 	EXP 	run_a: height = np.float64(0.2)
+127.5534 	EXP 	run_a: text = 'O'
+127.5534 	EXP 	fixation1: text = '+'
+127.5534 	EXP 	run_a: autoDraw = True
+127.9241 	EXP 	Device response: <KeyPress from None: t=127.92357680003624, value=space, duration=None>
+127.9249 	DATA 	Keypress: space
+127.9868 	EXP 	run_a: autoDraw = False
+127.9868 	EXP 	fixation1: autoDraw = True
+128.0237 	EXP 	Device response: <KeyPress from None: t=127.92357680003624, value=space, duration=0.0865247999317944>
+129.1411 	EXP 	New trial (rep=0, index=52): <Trial 52 (52 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.312), 'blank_dur': np.float64(1.306), 'trial_dur': np.float64(1.618), 'thisN': 52, 'thisTrialN': 52, 'thisRepN': 0}>
+129.1535 	INFO 	Keyboard events cleared
+129.1534 	EXP 	fixation1: autoDraw = False
+129.1534 	EXP 	run_a: autoDraw = False
+129.1534 	EXP 	fixation1: autoDraw = False
+129.1534 	EXP 	run_a: text = 'O'
+129.1534 	EXP 	fixation1: text = '+'
+129.1534 	EXP 	run_a: autoDraw = True
+129.4702 	EXP 	run_a: autoDraw = False
+129.4702 	EXP 	fixation1: autoDraw = True
+129.4905 	EXP 	Device response: <KeyPress from None: t=129.47771929996088, value=space, duration=None>
+129.4913 	DATA 	Keypress: space
+129.5573 	EXP 	Device response: <KeyPress from None: t=129.47771929996088, value=space, duration=0.0722422000253573>
+130.7737 	EXP 	New trial (rep=0, index=53): <Trial 53 (53 in rep 0) data={'stimulus': 'X', 'trial_type': 'nogo', 'corrAns': None, 'stim_dur': np.float64(0.46), 'blank_dur': np.float64(0.973), 'trial_dur': np.float64(1.433), 'thisN': 53, 'thisTrialN': 53, 'thisRepN': 0}>
+130.7874 	INFO 	Keyboard events cleared
+130.7873 	EXP 	fixation1: autoDraw = False
+130.7873 	EXP 	run_a: autoDraw = False
+130.7873 	EXP 	fixation1: autoDraw = False
+130.7873 	EXP 	run_a: height = np.float64(0.2)
+130.7873 	EXP 	run_a: height = np.float64(0.2)
+130.7873 	EXP 	run_a: height = np.float64(0.2)
+130.7873 	EXP 	run_a: text = 'X'
+130.7873 	EXP 	fixation1: text = '+'
+130.7873 	EXP 	run_a: autoDraw = True
+131.2535 	EXP 	run_a: autoDraw = False
+131.2535 	EXP 	fixation1: autoDraw = True
+132.2235 	EXP 	New trial (rep=0, index=54): <Trial 54 (54 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.338), 'blank_dur': np.float64(1.223), 'trial_dur': np.float64(1.561), 'thisN': 54, 'thisTrialN': 54, 'thisRepN': 0}>
+132.2369 	INFO 	Keyboard events cleared
+132.2368 	EXP 	fixation1: autoDraw = False
+132.2368 	EXP 	run_a: autoDraw = False
+132.2368 	EXP 	fixation1: autoDraw = False
+132.2368 	EXP 	run_a: height = np.float64(0.2)
+132.2368 	EXP 	run_a: height = np.float64(0.2)
+132.2368 	EXP 	run_a: height = np.float64(0.2)
+132.2368 	EXP 	run_a: text = 'O'
+132.2368 	EXP 	fixation1: text = '+'
+132.2368 	EXP 	run_a: autoDraw = True
+132.5869 	EXP 	run_a: autoDraw = False
+132.5869 	EXP 	fixation1: autoDraw = True
+132.5903 	EXP 	Device response: <KeyPress from None: t=132.58494600001723, value=space, duration=None>
+132.5912 	DATA 	Keypress: space
+132.6737 	EXP 	Device response: <KeyPress from None: t=132.58494600001723, value=space, duration=0.08354689995758235>
+133.8088 	EXP 	New trial (rep=0, index=55): <Trial 55 (55 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.328), 'blank_dur': np.float64(1.127), 'trial_dur': np.float64(1.455), 'thisN': 55, 'thisTrialN': 55, 'thisRepN': 0}>
+133.8208 	INFO 	Keyboard events cleared
+133.8207 	EXP 	fixation1: autoDraw = False
+133.8207 	EXP 	run_a: autoDraw = False
+133.8207 	EXP 	fixation1: autoDraw = False
+133.8207 	EXP 	run_a: text = 'O'
+133.8207 	EXP 	fixation1: text = '+'
+133.8207 	EXP 	run_a: autoDraw = True
+134.1545 	EXP 	run_a: autoDraw = False
+134.1545 	EXP 	fixation1: autoDraw = True
+134.1918 	EXP 	Device response: <KeyPress from None: t=134.17990520002786, value=space, duration=None>
+134.1928 	DATA 	Keypress: space
+134.2765 	EXP 	Device response: <KeyPress from None: t=134.17990520002786, value=space, duration=0.09561739990022033>
+135.2732 	EXP 	New trial (rep=0, index=56): <Trial 56 (56 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.393), 'blank_dur': np.float64(1.269), 'trial_dur': np.float64(1.662), 'thisN': 56, 'thisTrialN': 56, 'thisRepN': 0}>
+135.2867 	INFO 	Keyboard events cleared
+135.2866 	EXP 	fixation1: autoDraw = False
+135.2866 	EXP 	run_a: autoDraw = False
+135.2866 	EXP 	fixation1: autoDraw = False
+135.2866 	EXP 	run_a: text = 'O'
+135.2866 	EXP 	fixation1: text = '+'
+135.2866 	EXP 	run_a: autoDraw = True
+135.6065 	EXP 	Device response: <KeyPress from None: t=135.59348649997264, value=space, duration=None>
+135.6077 	DATA 	Keypress: space
+135.6736 	EXP 	Device response: <KeyPress from None: t=135.59348649997264, value=space, duration=0.07420250005088747>
+135.6867 	EXP 	run_a: autoDraw = False
+135.6867 	EXP 	fixation1: autoDraw = True
+136.9561 	EXP 	New trial (rep=0, index=57): <Trial 57 (57 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.315), 'blank_dur': np.float64(1.327), 'trial_dur': np.float64(1.642), 'thisN': 57, 'thisTrialN': 57, 'thisRepN': 0}>
+136.9701 	INFO 	Keyboard events cleared
+136.9700 	EXP 	fixation1: autoDraw = False
+136.9700 	EXP 	run_a: autoDraw = False
+136.9700 	EXP 	fixation1: autoDraw = False
+136.9700 	EXP 	run_a: text = 'O'
+136.9700 	EXP 	fixation1: text = '+'
+136.9700 	EXP 	run_a: autoDraw = True
+137.2873 	EXP 	run_a: autoDraw = False
+137.2873 	EXP 	fixation1: autoDraw = True
+137.3226 	EXP 	Device response: <KeyPress from None: t=137.30923619994428, value=space, duration=None>
+137.3232 	DATA 	Keypress: space
+137.4072 	EXP 	Device response: <KeyPress from None: t=137.30923619994428, value=space, duration=0.08311380003578961>
+138.6087 	EXP 	New trial (rep=0, index=58): <Trial 58 (58 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.471), 'blank_dur': np.float64(0.958), 'trial_dur': np.float64(1.429), 'thisN': 58, 'thisTrialN': 58, 'thisRepN': 0}>
+138.6211 	INFO 	Keyboard events cleared
+138.6209 	EXP 	fixation1: autoDraw = False
+138.6209 	EXP 	run_a: autoDraw = False
+138.6209 	EXP 	fixation1: autoDraw = False
+138.6209 	EXP 	run_a: text = 'O'
+138.6209 	EXP 	fixation1: text = '+'
+138.6209 	EXP 	run_a: autoDraw = True
+139.0586 	EXP 	Device response: <KeyPress from None: t=139.048064099974, value=space, duration=None>
+139.0597 	DATA 	Keypress: space
+139.1027 	EXP 	run_a: autoDraw = False
+139.1027 	EXP 	fixation1: autoDraw = True
+139.1403 	EXP 	Device response: <KeyPress from None: t=139.048064099974, value=space, duration=0.08956260001286864>
+140.0572 	EXP 	New trial (rep=0, index=59): <Trial 59 (59 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'stim_dur': np.float64(0.43), 'blank_dur': np.float64(1.132), 'trial_dur': np.float64(1.562), 'thisN': 59, 'thisTrialN': 59, 'thisRepN': 0}>
+140.0703 	INFO 	Keyboard events cleared
+140.0701 	EXP 	fixation1: autoDraw = False
+140.0701 	EXP 	run_a: autoDraw = False
+140.0701 	EXP 	fixation1: autoDraw = False
+140.0701 	EXP 	run_a: text = 'O'
+140.0701 	EXP 	fixation1: text = '+'
+140.0701 	EXP 	run_a: autoDraw = True
+140.5028 	EXP 	run_a: autoDraw = False
+140.5028 	EXP 	fixation1: autoDraw = True
+140.5243 	EXP 	Device response: <KeyPress from None: t=140.52260140003636, value=escape, duration=None>
+140.5250 	DATA 	Keypress: escape
+140.6066 	EXP 	Device response: <KeyPress from None: t=140.52260140003636, value=escape, duration=0.07926239992957562>
+140.6066 	EXP 	go-on-go-wn: status = STOPPED
+140.6197 	EXP 	fixation1: autoDraw = False
+140.6235 	EXP 	go-on-go-wn: status = STOPPED
+140.6477 	INFO 	saved data to 'C:\\Users\\talb\\Desktop\\experiment_white_noise\\actual_experiment\\data\\pilot_go-on-go-wn_2026-12-02_14h25.32.574.csv'
+140.6503 	INFO 	saved data to C:\Users\talb\Desktop\experiment_white_noise\actual_experiment\data\pilot_go-on-go-wn_2026-12-02_14h25.32.574.psydat
+140.9415 	DEBUG 	Saving data for go-on-go-wn ExperimentHandler
+140.9445 	INFO 	Stopping keyboard key buffers.

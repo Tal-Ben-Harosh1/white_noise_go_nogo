@@ -1,0 +1,161 @@
+6.1163 	WARNING 	Trailing spaces were removed from the data file path 'C:\Users\talb\Desktop\experiment_white_noise\actual_experiment\data/pilot_go-on-go-wn_2026-12-02_13h17.10.219', it will be saved as 'C:\Users\talb\Desktop\experiment_white_noise\actual_experiment\data\pilot_go-on-go-wn_2026-12-02_13h17.10.219'.
+6.1209 	DEBUG 	Fullscreen settings ignored as running in pilot mode.
+6.1218 	INFO 	Loaded monitor calibration from ['2026_11_22 16:40']
+6.3679 	INFO 	Using renderer 'Intel(R) Arc(TM) Graphics' for graphics
+6.3679 	INFO 	OpenGL version supported by driver is 4..
+6.4164 	EXP 	Created window1 = Window(allowGUI=False, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x00000159078B5AE0>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x00000159078B5420>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0.    , 0.    , 0.2431]), colorSpace='rgb', depthBits=8, fullscr=False, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x000001590F7128F0>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(560.0), np.float64(300.0)], screen=0, size=array([800, 600]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+6.4165 	EXP 	window1: backgroundImage = ''
+6.4165 	EXP 	window1: backgroundFit = 'fill'
+6.4432 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.4579 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.4701 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.4862 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.5003 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.5110 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.5202 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.5358 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.5466 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.5554 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.5650 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.5741 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.5920 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.6013 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.6155 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.6254 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.6361 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.6537 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.6746 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.6965 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.7105 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.7109 	DEBUG 	Uploading Texture Font fontname to graphics card
+6.7151 	DEBUG 	Upload of Texture Font fontname complete
+6.7283 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.7376 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.7501 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.7506 	DEBUG 	Uploading Texture Font fontname to graphics card
+6.7563 	DEBUG 	Upload of Texture Font fontname complete
+6.7575 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+6.7575 	EXP 	window1: recordFrameIntervals = False
+6.9273 	EXP 	window1: recordFrameIntervals = True
+8.5953 	EXP 	window1: recordFrameIntervals = False
+8.5953 	EXP 	Screen (0) actual frame rate measured at 60.20Hz
+8.6216 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.6327 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.6438 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.6576 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.6681 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.6812 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.6911 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.7011 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.7105 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.7201 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.7204 	DEBUG 	Uploading Texture Font fontname to graphics card
+8.7209 	DEBUG 	Upload of Texture Font fontname complete
+9.0098 	INFO 	keyboard.Keyboard is using ptb backend.
+9.2093 	DEBUG 	Found speaker device: Headset Earphone (Jabra Evolve 65) (7.0)
+9.2456 	INFO 	New audio device 7 with handle 0 opened as PortAudio stream:
+9.2456 	INFO 	For 2 channels Playback: Audio subsystem is Windows WASAPI, Audio device name is Headset Earphone (Jabra Evolve 65)
+9.2457 	INFO 	Real samplerate 48000.000000 Hz. Input latency 0.000000 msecs, Output latency 22.000000 msecs.
+9.2457 	INFO 	Created stream for speaker device: Headset Earphone (Jabra Evolve 65) (7.0)
+9.2477 	EXP 	go-on-go-wn: status = STARTED
+9.3186 	EXP 	Created intro_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.09), italic=False, languageStyle='LTR', name='intro_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+9.3225 	INFO 	Loaded psychtoolbox audio version 3.0.19.696976569
+9.3227 	DEBUG 	Found speaker device: Speakers (Senary Audio) (6.0)
+9.3769 	INFO 	Created stream for speaker device: Speakers (Senary Audio) (6.0)
+9.3791 	EXP 	: sampleRate = 48000
+9.3792 	EXP 	: channels = None
+9.3801 	EXP 	: sampleRate = 44100
+10.3377 	INFO 	Resampled audio from 44100Hz to 48000Hz using method 'default'.
+10.3764 	DEBUG 	Found speaker device: Speakers (Senary Audio) (6.0)
+10.3820 	INFO 	Created stream for speaker device: Speakers (Senary Audio) (6.0)
+10.3834 	EXP 	: sampleRate = 48000
+10.3834 	EXP 	: channels = None
+10.3839 	EXP 	: sampleRate = 44100
+11.3581 	INFO 	Resampled audio from 44100Hz to 48000Hz using method 'default'.
+11.4096 	EXP 	Created countdown_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.2, italic=False, languageStyle='LTR', name='countdown_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+11.4116 	EXP 	Created practice_xo = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.3, italic=False, languageStyle='LTR', name='practice_xo', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+11.4194 	EXP 	Created before_1_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.09), italic=False, languageStyle='LTR', name='before_1_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+11.4236 	EXP 	Created text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.09), italic=False, languageStyle='LTR', name='text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text="Let\\'s begin!\n\nPress SPACE to start.", units='height', win=Window(...), wrapWidth=1)
+11.4243 	EXP 	Created countdown_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.2, italic=False, languageStyle='LTR', name='countdown_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+11.4254 	EXP 	Created run_a = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.2, italic=False, languageStyle='LTR', name='run_a', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+11.4362 	EXP 	Created break_between = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05), italic=False, languageStyle='LTR', name='break_between', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='First part done. \nYou have a 30 second break', units='height', win=Window(...), wrapWidth=1)
+11.4404 	EXP 	Created text_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05), italic=False, languageStyle='LTR', name='text_2', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='To continue to the next part\nPress SPACE', units='height', win=Window(...), wrapWidth=1)
+0.0365 	INFO 	Keyboard events cleared
+0.0364 	EXP 	intro_text: autoDraw = True
+1.7976 	EXP 	Device response: <KeyPress from None: t=1.776190000004135, value=space, duration=None>
+1.8064 	DEBUG 	Read csv file with pandas: countdown.csv
+1.8074 	DEBUG 	Clearing unnamed columns from countdown.csv
+1.8078 	EXP 	Imported countdown.csv as conditions, 3 conditions, 1 params
+1.8083 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'count_nums': np.int64(3), 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+1.8126 	EXP 	Sound  reached end of file
+1.8126 	EXP 	Playing sound  on speaker Speakers (Senary Audio)
+1.8142 	DATA 	Keypress: space
+1.8195 	EXP 	intro_text: autoDraw = False
+1.8195 	EXP 	countdown_text: height = np.float64(0.2)
+1.8195 	EXP 	countdown_text: height = np.float64(0.2)
+1.8195 	EXP 	countdown_text: height = np.float64(0.2)
+1.8195 	EXP 	countdown_text: text = np.int64(3)
+1.8195 	EXP 	countdown_text: autoDraw = True
+1.8217 	EXP 	Device response: <KeyPress from None: t=1.776190000004135, value=space, duration=0.042086000088602304>
+2.8077 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'count_nums': np.int64(2), 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+2.8116 	EXP 	Playing sound  on speaker Speakers (Senary Audio)
+2.8201 	EXP 	countdown_text: autoDraw = False
+2.8201 	EXP 	countdown_text: height = np.float64(0.2)
+2.8201 	EXP 	countdown_text: height = np.float64(0.2)
+2.8201 	EXP 	countdown_text: height = np.float64(0.2)
+2.8201 	EXP 	countdown_text: text = np.int64(2)
+2.8201 	EXP 	countdown_text: autoDraw = True
+3.8074 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'count_nums': np.int64(1), 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+3.8120 	EXP 	Playing sound  on speaker Speakers (Senary Audio)
+3.8194 	EXP 	countdown_text: autoDraw = False
+3.8194 	EXP 	countdown_text: height = np.float64(0.2)
+3.8194 	EXP 	countdown_text: height = np.float64(0.2)
+3.8194 	EXP 	countdown_text: height = np.float64(0.2)
+3.8194 	EXP 	countdown_text: text = np.int64(1)
+3.8194 	EXP 	countdown_text: autoDraw = True
+4.8081 	EXP 	Playing sound  on speaker Speakers (Senary Audio)
+4.8160 	DEBUG 	Read csv file with pandas: practice_conditions.csv
+4.8175 	DEBUG 	Clearing unnamed columns from practice_conditions.csv
+4.8189 	EXP 	Imported practice_conditions.csv as conditions, 16 conditions, 4 params
+4.8196 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corr_ans': 'space', 'isi_duration': np.float64(0.41), 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+4.8362 	EXP 	countdown_text: autoDraw = False
+4.8362 	EXP 	practice_xo: height = np.float64(0.3)
+4.8362 	EXP 	practice_xo: height = np.float64(0.3)
+4.8362 	EXP 	practice_xo: height = np.float64(0.3)
+4.8362 	EXP 	practice_xo: text = 'O'
+6.8021 	INFO 	Keyboard events cleared
+6.8020 	EXP 	practice_xo: autoDraw = True
+7.1532 	EXP 	practice_xo: autoDraw = False
+8.7892 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corr_ans': 'space', 'isi_duration': np.float64(0.73), 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+8.8031 	INFO 	Keyboard events cleared
+8.8029 	EXP 	practice_xo: autoDraw = False
+8.8029 	EXP 	practice_xo: text = 'O'
+8.8029 	EXP 	practice_xo: autoDraw = True
+9.1528 	EXP 	practice_xo: autoDraw = False
+10.7896 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corr_ans': 'space', 'isi_duration': np.float64(0.57), 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+10.8030 	INFO 	Keyboard events cleared
+10.8028 	EXP 	practice_xo: autoDraw = False
+10.8028 	EXP 	practice_xo: text = 'O'
+10.8028 	EXP 	practice_xo: autoDraw = True
+11.1527 	EXP 	practice_xo: autoDraw = False
+12.7893 	EXP 	New trial (rep=0, index=3): <Trial 3 (3 in rep 0) data={'stimulus': 'X', 'trial_type': 'nogo', 'corr_ans': None, 'isi_duration': np.float64(0.7), 'thisN': 3, 'thisTrialN': 3, 'thisRepN': 0}>
+12.8028 	INFO 	Keyboard events cleared
+12.8027 	EXP 	practice_xo: autoDraw = False
+12.8027 	EXP 	practice_xo: height = np.float64(0.3)
+12.8027 	EXP 	practice_xo: height = np.float64(0.3)
+12.8027 	EXP 	practice_xo: height = np.float64(0.3)
+12.8027 	EXP 	practice_xo: text = 'X'
+12.8027 	EXP 	practice_xo: autoDraw = True
+12.8735 	EXP 	Device response: <KeyPress from None: t=12.858375700074248, value=space, duration=None>
+12.8743 	DATA 	Keypress: space
+13.0404 	EXP 	Device response: <KeyPress from None: t=12.858375700074248, value=space, duration=0.17176940001081675>
+13.1526 	EXP 	practice_xo: autoDraw = False
+13.8228 	EXP 	Device response: <KeyPress from None: t=13.813572500017472, value=escape, duration=None>
+13.8234 	DATA 	Keypress: escape
+13.9396 	EXP 	Device response: <KeyPress from None: t=13.813572500017472, value=escape, duration=0.1197762000374496>
+13.9397 	EXP 	go-on-go-wn: status = STOPPED
+13.9560 	EXP 	go-on-go-wn: status = STOPPED
+13.9643 	INFO 	saved data to 'C:\\Users\\talb\\Desktop\\experiment_white_noise\\actual_experiment\\data\\pilot_go-on-go-wn_2026-12-02_13h17.10.219.csv'
+13.9654 	INFO 	saved data to C:\Users\talb\Desktop\experiment_white_noise\actual_experiment\data\pilot_go-on-go-wn_2026-12-02_13h17.10.219.psydat
+14.3784 	DEBUG 	Saving data for go-on-go-wn ExperimentHandler
+14.3873 	INFO 	Stopping keyboard key buffers.

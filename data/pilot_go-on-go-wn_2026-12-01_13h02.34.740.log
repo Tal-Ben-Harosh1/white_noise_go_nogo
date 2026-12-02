@@ -1,0 +1,61 @@
+9.2603 	WARNING 	Trailing spaces were removed from the data file path 'C:\Users\talb\Desktop\experiment_white_noise\actual_experiment\data/pilot_go-on-go-wn_2026-12-01_13h02.34.740', it will be saved as 'C:\Users\talb\Desktop\experiment_white_noise\actual_experiment\data\pilot_go-on-go-wn_2026-12-01_13h02.34.740'.
+9.2653 	DEBUG 	Fullscreen settings ignored as running in pilot mode.
+9.2672 	INFO 	Loaded monitor calibration from ['2026_11_22 16:40']
+9.6142 	INFO 	Using renderer 'Intel(R) Arc(TM) Graphics' for graphics
+9.6142 	INFO 	OpenGL version supported by driver is 4..
+9.6691 	EXP 	Created window1 = Window(allowGUI=False, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x000001C3CA3B9A50>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x000001C3CA3B9FF0>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=False, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x000001C3C7946BC0>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(560.0), np.float64(300.0)], screen=0, size=array([800, 600]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+9.6692 	EXP 	window1: backgroundImage = ''
+9.6692 	EXP 	window1: backgroundFit = 'none'
+9.7002 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.7172 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.7335 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.7498 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.7663 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.7828 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.7993 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.8158 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.8321 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.8489 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.8660 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.8830 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.8995 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.9157 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.9336 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.9502 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.9674 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.9835 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.0021 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.0200 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.0360 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.0367 	DEBUG 	Uploading Texture Font fontname to graphics card
+10.0456 	DEBUG 	Upload of Texture Font fontname complete
+10.0721 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.0906 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.1076 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+10.1080 	DEBUG 	Uploading Texture Font fontname to graphics card
+10.1159 	DEBUG 	Upload of Texture Font fontname complete
+10.1178 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+10.1179 	EXP 	window1: recordFrameIntervals = False
+10.2919 	EXP 	window1: recordFrameIntervals = True
+11.9599 	EXP 	window1: recordFrameIntervals = False
+11.9599 	EXP 	Screen (0) actual frame rate measured at 58.69Hz
+11.9914 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+12.0088 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+12.0258 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+12.0425 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+12.0589 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+12.0755 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+12.0919 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+12.1087 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+12.1252 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+12.1414 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+12.1419 	DEBUG 	Uploading Texture Font fontname to graphics card
+12.1427 	DEBUG 	Upload of Texture Font fontname complete
+12.3758 	INFO 	keyboard.Keyboard is using ptb backend.
+12.3759 	EXP 	go-on-go-wn: status = STARTED
+12.3994 	EXP 	Created intro_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='intro_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+12.4005 	EXP 	Created intro_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='intro_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+0.0750 	DEBUG 	Saving data for go-on-go-wn ExperimentHandler
+0.0767 	INFO 	saved data to C:\Users\talb\Desktop\experiment_white_noise\actual_experiment\data\pilot_go-on-go-wn_2026-12-01_13h02.34.740.psydat
+0.0806 	INFO 	saved data to 'C:\\Users\\talb\\Desktop\\experiment_white_noise\\actual_experiment\\data\\pilot_go-on-go-wn_2026-12-01_13h02.34.740.csv'
+0.0911 	INFO 	Stopping keyboard key buffers.

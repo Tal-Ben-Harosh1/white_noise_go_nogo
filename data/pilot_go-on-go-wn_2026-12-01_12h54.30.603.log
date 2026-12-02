@@ -1,0 +1,64 @@
+8.2013 	WARNING 	Trailing spaces were removed from the data file path 'C:\Users\talb\Desktop\experiment_white_noise\actual_experiment\data/pilot_go-on-go-wn_2026-12-01_12h54.30.603', it will be saved as 'C:\Users\talb\Desktop\experiment_white_noise\actual_experiment\data\pilot_go-on-go-wn_2026-12-01_12h54.30.603'.
+8.2039 	DEBUG 	Fullscreen settings ignored as running in pilot mode.
+8.2054 	INFO 	Loaded monitor calibration from ['2026_11_22 16:40']
+8.5598 	INFO 	Using renderer 'Intel(R) Arc(TM) Graphics' for graphics
+8.5599 	INFO 	OpenGL version supported by driver is 4..
+8.6196 	EXP 	Created window1 = Window(allowGUI=False, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x000002029FCDA260>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x000002029FCDA380>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=False, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x00000202A5482650>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(560.0), np.float64(300.0)], screen=0, size=array([800, 600]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+8.6197 	EXP 	window1: backgroundImage = ''
+8.6198 	EXP 	window1: backgroundFit = 'none'
+8.6587 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.6755 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.6926 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.7095 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.7274 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.7460 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.7633 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.7833 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.8013 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.8182 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.8358 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.8540 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.8728 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.8914 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.9111 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.9287 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.9463 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.9628 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.9790 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+8.9958 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.0120 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.0126 	DEBUG 	Uploading Texture Font fontname to graphics card
+9.0208 	DEBUG 	Upload of Texture Font fontname complete
+9.0486 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.0675 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.0875 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+9.0880 	DEBUG 	Uploading Texture Font fontname to graphics card
+9.0942 	DEBUG 	Upload of Texture Font fontname complete
+9.0958 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+9.0958 	EXP 	window1: recordFrameIntervals = False
+9.2631 	EXP 	window1: recordFrameIntervals = True
+9.6004 	WARNING 	t of last frame was 20.35ms (=1/49)
+10.0000 	WARNING 	t of last frame was 20.57ms (=1/48)
+10.2506 	WARNING 	t of last frame was 20.27ms (=1/49)
+10.4666 	WARNING 	t of last frame was 20.58ms (=1/48)
+10.9333 	EXP 	window1: recordFrameIntervals = False
+10.9334 	EXP 	Screen (0) actual frame rate measured at 58.97Hz
+10.9748 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+11.0047 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+11.0362 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+11.0678 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+11.1000 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+11.1313 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+11.1612 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+11.1914 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+11.2219 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+11.2521 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+11.2530 	DEBUG 	Uploading Texture Font fontname to graphics card
+11.2542 	DEBUG 	Upload of Texture Font fontname complete
+11.6127 	INFO 	keyboard.Keyboard is using ptb backend.
+11.6128 	EXP 	go-on-go-wn: status = STARTED
+11.7330 	EXP 	Created intro_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05), italic=False, languageStyle='LTR', name='intro_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='ברוכים הבאים!\nלחץ על מקש רווח כדי להתחיל', units='height', win=Window(...), wrapWidth=1)
+0.0845 	DEBUG 	Saving data for go-on-go-wn ExperimentHandler
+0.0858 	INFO 	saved data to C:\Users\talb\Desktop\experiment_white_noise\actual_experiment\data\pilot_go-on-go-wn_2026-12-01_12h54.30.603.psydat
+0.0885 	INFO 	saved data to 'C:\\Users\\talb\\Desktop\\experiment_white_noise\\actual_experiment\\data\\pilot_go-on-go-wn_2026-12-01_12h54.30.603.csv'
+0.1034 	INFO 	Stopping keyboard key buffers.
