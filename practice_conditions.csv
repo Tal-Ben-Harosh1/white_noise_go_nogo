@@ -1,4 +1,4 @@
-stimulus,trial_type,corr_ans,isi_duration
+stimulus,trial_type,corrAns,isi_duration
 O,go,space,0.41
 O,go,space,0.73
 O,go,space,0.57

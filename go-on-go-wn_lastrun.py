@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2026.2.5),
-    on December 03, 2026, at 16:42
+    on December 04, 2026, at 11:33
 If you publish work using this script the most relevant publication is:
 
     Peirce J, Gray JR, Simpson S, MacAskill M, Höchenberger R, Sogo H, Kastman E, Lindeløv JK. (2019) 
@@ -387,20 +387,9 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     
     # Start Code - component code to be run after the window creation
     
-    # --- Initialize components for Routine "instructions" ---
-    instructions_image = visual.ImageStim(
-        win=win,
-        name='instructions_image', 
-        image='instructions_image.png', mask=None, anchor='center',
-        ori=0.0, pos=(0, 0), draggable=False, size=None,
-        color=[1,1,1], colorSpace='rgb', opacity=None,
-        flipHoriz=False, flipVert=False,
-        texRes=128.0, interpolate=True, depth=0.0)
-    end_instructions = keyboard.Keyboard(deviceName='defaultKeyboard', backend='PsychToolbox')
-    
     # --- Initialize components for Routine "trial" ---
     intro_text = visual.TextStim(win=win, name='intro_text',
-        text='Welcome! \n\nPress SPACE to start\nthe practice run',
+        text='Welcome! \n\nPress SPACE to continue',
         font='Arial',
         pos=(0, 0), draggable=False, height=0.09, wrapWidth=None, ori=0.0, 
         color='white', colorSpace='rgb', opacity=None, 
@@ -424,6 +413,17 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     # טעינה מראש כדי שלא יהיה עיכוב בתחילת הבלוקים
     noise1 = sound.Sound(noise1_file, volume=1)
     noise2 = sound.Sound(noise2_file, volume=1)
+    
+    # --- Initialize components for Routine "instructions" ---
+    instructions_image = visual.ImageStim(
+        win=win,
+        name='instructions_image', 
+        image='instructions_image.jpg', mask=None, anchor='center',
+        ori=0.0, pos=(0, 0), draggable=False, size=(1.6, 0.9),
+        color=[1,1,1], colorSpace='rgb', opacity=None,
+        flipHoriz=False, flipVert=False,
+        texRes=128.0, interpolate=True, depth=0.0)
+    end_instructions = keyboard.Keyboard(deviceName='defaultKeyboard', backend='PsychToolbox')
     
     # --- Initialize components for Routine "countdown" ---
     countdown_text = visual.TextStim(win=win, name='countdown_text',
@@ -460,11 +460,27 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         languageStyle='LTR',
         depth=-2.0);
     
+    # --- Initialize components for Routine "feedback" ---
+    feedback_text = visual.TextStim(win=win, name='feedback_text',
+        text='',
+        font='Arial',
+        pos=(0, 0), draggable=False, height=0.05, wrapWidth=None, ori=0.0, 
+        color='white', colorSpace='rgb', opacity=None, 
+        languageStyle='LTR',
+        depth=-1.0);
+    fix = visual.TextStim(win=win, name='fix',
+        text='+',
+        font='Arial',
+        pos=(0, 0), draggable=False, height=0.1, wrapWidth=None, ori=0.0, 
+        color='white', colorSpace='rgb', opacity=None, 
+        languageStyle='LTR',
+        depth=-2.0);
+    
     # --- Initialize components for Routine "little_break_before_start" ---
     before_1_text = visual.TextStim(win=win, name='before_1_text',
-        text='Practice run is over.\nYou have a 20 second break.\nIf you have questions, \nfeel free to ask.',
+        text='Practice run is over.\nIf you have any questions, \nfeel free to ask.\n\nYou will not get \nfeedback (correct/wrong press) from now on.',
         font='Arial',
-        pos=(0, 0), draggable=False, height=0.09, wrapWidth=None, ori=0.0, 
+        pos=(0, 0), draggable=False, height=0.075, wrapWidth=None, ori=0.0, 
         color='white', colorSpace='rgb', opacity=None, 
         languageStyle='LTR',
         depth=0.0);
@@ -606,151 +622,6 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     expInfo['expStart'] = data.getDateStr(
         format='%Y-%m-%d %Hh%M.%S.%f %z', fractionalSecondDigits=6
     )
-    
-    # --- Prepare to start Routine "instructions" ---
-    # create an object to store info about Routine instructions
-    instructions = data.Routine(
-        name='instructions',
-        components=[instructions_image, end_instructions],
-    )
-    instructions.status = NOT_STARTED
-    continueRoutine = True
-    # update component parameters for each repeat
-    # create starting attributes for end_instructions
-    end_instructions.keys = []
-    end_instructions.rt = []
-    _end_instructions_allKeys = []
-    # store start times for instructions
-    instructions.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
-    instructions.tStart = globalClock.getTime(format='float')
-    instructions.status = STARTED
-    thisExp.addData('instructions.started', instructions.tStart)
-    instructions.maxDuration = None
-    # keep track of which components have finished
-    instructionsComponents = instructions.components
-    for thisComponent in instructions.components:
-        thisComponent.tStart = None
-        thisComponent.tStop = None
-        thisComponent.tStartRefresh = None
-        thisComponent.tStopRefresh = None
-        if hasattr(thisComponent, 'status'):
-            thisComponent.status = NOT_STARTED
-    # reset timers
-    t = 0
-    _timeToFirstFrame = win.getFutureFlipTime(clock="now")
-    frameN = -1
-    
-    # --- Run Routine "instructions" ---
-    thisExp.currentRoutine = instructions
-    instructions.forceEnded = routineForceEnded = not continueRoutine
-    while continueRoutine:
-        # get current time
-        t = routineTimer.getTime()
-        tThisFlip = win.getFutureFlipTime(clock=routineTimer)
-        tThisFlipGlobal = win.getFutureFlipTime(clock=None)
-        frameN = frameN + 1  # number of completed frames (so 0 is the first frame)
-        # update/draw components on each frame
-        
-        # *instructions_image* updates
-        
-        # if instructions_image is starting this frame...
-        if instructions_image.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
-            # keep track of start time/frame for later
-            instructions_image.frameNStart = frameN  # exact frame index
-            instructions_image.tStart = t  # local t and not account for scr refresh
-            instructions_image.tStartRefresh = tThisFlipGlobal  # on global time
-            win.timeOnFlip(instructions_image, 'tStartRefresh')  # time at next scr refresh
-            # add timestamp to datafile
-            thisExp.timestampOnFlip(win, 'instructions_image.started')
-            # update status
-            instructions_image.status = STARTED
-            instructions_image.setAutoDraw(True)
-        
-        # if instructions_image is active this frame...
-        if instructions_image.status == STARTED:
-            # update params
-            pass
-        
-        # *end_instructions* updates
-        waitOnFlip = False
-        
-        # if end_instructions is starting this frame...
-        if end_instructions.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
-            # keep track of start time/frame for later
-            end_instructions.frameNStart = frameN  # exact frame index
-            end_instructions.tStart = t  # local t and not account for scr refresh
-            end_instructions.tStartRefresh = tThisFlipGlobal  # on global time
-            win.timeOnFlip(end_instructions, 'tStartRefresh')  # time at next scr refresh
-            # add timestamp to datafile
-            thisExp.timestampOnFlip(win, 'end_instructions.started')
-            # update status
-            end_instructions.status = STARTED
-            # keyboard checking is just starting
-            waitOnFlip = True
-            win.callOnFlip(end_instructions.clock.reset)  # t=0 on next screen flip
-            win.callOnFlip(end_instructions.clearEvents, eventType='keyboard')  # clear events on next screen flip
-        if end_instructions.status == STARTED and not waitOnFlip:
-            theseKeys = end_instructions.getKeys(keyList=['space'], ignoreKeys=["escape"], waitRelease=False)
-            _end_instructions_allKeys.extend(theseKeys)
-            if len(_end_instructions_allKeys):
-                end_instructions.keys = _end_instructions_allKeys[-1].name  # just the last key pressed
-                end_instructions.rt = _end_instructions_allKeys[-1].rt
-                end_instructions.duration = _end_instructions_allKeys[-1].duration
-                # a response ends the routine
-                continueRoutine = False
-        
-        # check for quit (typically the Esc key)
-        if defaultKeyboard.getKeys(keyList=["escape"]):
-            thisExp.status = FINISHED
-        if thisExp.status == FINISHED or endExpNow:
-            endExperiment(thisExp, win=win)
-            return
-        # pause experiment here if requested
-        if thisExp.status == PAUSED:
-            pauseExperiment(
-                thisExp=thisExp, 
-                win=win, 
-                timers=[routineTimer, globalClock], 
-                currentRoutine=instructions,
-            )
-            # skip the frame we paused on
-            continue
-        
-        # has a Component requested the Routine to end?
-        if not continueRoutine:
-            instructions.forceEnded = routineForceEnded = True
-        # has the Routine been forcibly ended?
-        if instructions.forceEnded or routineForceEnded:
-            break
-        # has every Component finished?
-        continueRoutine = False
-        for thisComponent in instructions.components:
-            if hasattr(thisComponent, "status") and thisComponent.status != FINISHED:
-                continueRoutine = True
-                break  # at least one component has not yet finished
-        
-        # refresh the screen
-        if continueRoutine:  # don't flip if this routine is over or we'll get a blank screen
-            win.flip()
-    
-    # --- Ending Routine "instructions" ---
-    for thisComponent in instructions.components:
-        if hasattr(thisComponent, "setAutoDraw"):
-            thisComponent.setAutoDraw(False)
-    # store stop times for instructions
-    instructions.tStop = globalClock.getTime(format='float')
-    instructions.tStopRefresh = tThisFlipGlobal
-    thisExp.addData('instructions.stopped', instructions.tStop)
-    # check responses
-    if end_instructions.keys in ['', [], None]:  # No response was made
-        end_instructions.keys = None
-    thisExp.addData('end_instructions.keys',end_instructions.keys)
-    if end_instructions.keys != None:  # we had a response
-        thisExp.addData('end_instructions.rt', end_instructions.rt)
-        thisExp.addData('end_instructions.duration', end_instructions.duration)
-    thisExp.nextEntry()
-    # the Routine "instructions" was not non-slip safe, so reset the non-slip timer
-    routineTimer.reset()
     
     # --- Prepare to start Routine "trial" ---
     # create an object to store info about Routine trial
@@ -899,6 +770,151 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         thisExp.addData('space_to_begin_practice.duration', space_to_begin_practice.duration)
     thisExp.nextEntry()
     # the Routine "trial" was not non-slip safe, so reset the non-slip timer
+    routineTimer.reset()
+    
+    # --- Prepare to start Routine "instructions" ---
+    # create an object to store info about Routine instructions
+    instructions = data.Routine(
+        name='instructions',
+        components=[instructions_image, end_instructions],
+    )
+    instructions.status = NOT_STARTED
+    continueRoutine = True
+    # update component parameters for each repeat
+    # create starting attributes for end_instructions
+    end_instructions.keys = []
+    end_instructions.rt = []
+    _end_instructions_allKeys = []
+    # store start times for instructions
+    instructions.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
+    instructions.tStart = globalClock.getTime(format='float')
+    instructions.status = STARTED
+    thisExp.addData('instructions.started', instructions.tStart)
+    instructions.maxDuration = None
+    # keep track of which components have finished
+    instructionsComponents = instructions.components
+    for thisComponent in instructions.components:
+        thisComponent.tStart = None
+        thisComponent.tStop = None
+        thisComponent.tStartRefresh = None
+        thisComponent.tStopRefresh = None
+        if hasattr(thisComponent, 'status'):
+            thisComponent.status = NOT_STARTED
+    # reset timers
+    t = 0
+    _timeToFirstFrame = win.getFutureFlipTime(clock="now")
+    frameN = -1
+    
+    # --- Run Routine "instructions" ---
+    thisExp.currentRoutine = instructions
+    instructions.forceEnded = routineForceEnded = not continueRoutine
+    while continueRoutine:
+        # get current time
+        t = routineTimer.getTime()
+        tThisFlip = win.getFutureFlipTime(clock=routineTimer)
+        tThisFlipGlobal = win.getFutureFlipTime(clock=None)
+        frameN = frameN + 1  # number of completed frames (so 0 is the first frame)
+        # update/draw components on each frame
+        
+        # *instructions_image* updates
+        
+        # if instructions_image is starting this frame...
+        if instructions_image.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+            # keep track of start time/frame for later
+            instructions_image.frameNStart = frameN  # exact frame index
+            instructions_image.tStart = t  # local t and not account for scr refresh
+            instructions_image.tStartRefresh = tThisFlipGlobal  # on global time
+            win.timeOnFlip(instructions_image, 'tStartRefresh')  # time at next scr refresh
+            # add timestamp to datafile
+            thisExp.timestampOnFlip(win, 'instructions_image.started')
+            # update status
+            instructions_image.status = STARTED
+            instructions_image.setAutoDraw(True)
+        
+        # if instructions_image is active this frame...
+        if instructions_image.status == STARTED:
+            # update params
+            pass
+        
+        # *end_instructions* updates
+        waitOnFlip = False
+        
+        # if end_instructions is starting this frame...
+        if end_instructions.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+            # keep track of start time/frame for later
+            end_instructions.frameNStart = frameN  # exact frame index
+            end_instructions.tStart = t  # local t and not account for scr refresh
+            end_instructions.tStartRefresh = tThisFlipGlobal  # on global time
+            win.timeOnFlip(end_instructions, 'tStartRefresh')  # time at next scr refresh
+            # add timestamp to datafile
+            thisExp.timestampOnFlip(win, 'end_instructions.started')
+            # update status
+            end_instructions.status = STARTED
+            # keyboard checking is just starting
+            waitOnFlip = True
+            win.callOnFlip(end_instructions.clock.reset)  # t=0 on next screen flip
+            win.callOnFlip(end_instructions.clearEvents, eventType='keyboard')  # clear events on next screen flip
+        if end_instructions.status == STARTED and not waitOnFlip:
+            theseKeys = end_instructions.getKeys(keyList=['space'], ignoreKeys=["escape"], waitRelease=False)
+            _end_instructions_allKeys.extend(theseKeys)
+            if len(_end_instructions_allKeys):
+                end_instructions.keys = _end_instructions_allKeys[-1].name  # just the last key pressed
+                end_instructions.rt = _end_instructions_allKeys[-1].rt
+                end_instructions.duration = _end_instructions_allKeys[-1].duration
+                # a response ends the routine
+                continueRoutine = False
+        
+        # check for quit (typically the Esc key)
+        if defaultKeyboard.getKeys(keyList=["escape"]):
+            thisExp.status = FINISHED
+        if thisExp.status == FINISHED or endExpNow:
+            endExperiment(thisExp, win=win)
+            return
+        # pause experiment here if requested
+        if thisExp.status == PAUSED:
+            pauseExperiment(
+                thisExp=thisExp, 
+                win=win, 
+                timers=[routineTimer, globalClock], 
+                currentRoutine=instructions,
+            )
+            # skip the frame we paused on
+            continue
+        
+        # has a Component requested the Routine to end?
+        if not continueRoutine:
+            instructions.forceEnded = routineForceEnded = True
+        # has the Routine been forcibly ended?
+        if instructions.forceEnded or routineForceEnded:
+            break
+        # has every Component finished?
+        continueRoutine = False
+        for thisComponent in instructions.components:
+            if hasattr(thisComponent, "status") and thisComponent.status != FINISHED:
+                continueRoutine = True
+                break  # at least one component has not yet finished
+        
+        # refresh the screen
+        if continueRoutine:  # don't flip if this routine is over or we'll get a blank screen
+            win.flip()
+    
+    # --- Ending Routine "instructions" ---
+    for thisComponent in instructions.components:
+        if hasattr(thisComponent, "setAutoDraw"):
+            thisComponent.setAutoDraw(False)
+    # store stop times for instructions
+    instructions.tStop = globalClock.getTime(format='float')
+    instructions.tStopRefresh = tThisFlipGlobal
+    thisExp.addData('instructions.stopped', instructions.tStop)
+    # check responses
+    if end_instructions.keys in ['', [], None]:  # No response was made
+        end_instructions.keys = None
+    thisExp.addData('end_instructions.keys',end_instructions.keys)
+    if end_instructions.keys != None:  # we had a response
+        thisExp.addData('end_instructions.rt', end_instructions.rt)
+        thisExp.addData('end_instructions.duration', end_instructions.duration)
+    thisExp.nextEntry()
+    # the Routine "instructions" was not non-slip safe, so reset the non-slip timer
     routineTimer.reset()
     
     # set up handler to look after randomisation of conditions etc
@@ -1371,6 +1387,13 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
                     press_practice.keys = _press_practice_allKeys[0].name  # just the first key pressed
                     press_practice.rt = _press_practice_allKeys[0].rt
                     press_practice.duration = _press_practice_allKeys[0].duration
+                    # was this correct?
+                    if (press_practice.keys == str(corrAns)) or (press_practice.keys == corrAns):
+                        press_practice.corr = 1
+                    else:
+                        press_practice.corr = 0
+                    # a response ends the routine
+                    continueRoutine = False
             
             # *fixation_p* updates
             
@@ -1447,7 +1470,14 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         # check responses
         if press_practice.keys in ['', [], None]:  # No response was made
             press_practice.keys = None
+            # was no response the correct answer?!
+            if str(corrAns).lower() == 'none':
+               press_practice.corr = 1;  # correct non-response
+            else:
+               press_practice.corr = 0;  # failed to respond (incorrectly)
+        # store data for practice_loop (TrialHandler)
         practice_loop.addData('press_practice.keys',press_practice.keys)
+        practice_loop.addData('press_practice.corr', press_practice.corr)
         if press_practice.keys != None:  # we had a response
             practice_loop.addData('press_practice.rt', press_practice.rt)
             practice_loop.addData('press_practice.duration', press_practice.duration)
@@ -1458,6 +1488,179 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
             routineTimer.reset()
         else:
             routineTimer.addTime(-2.000000)
+        
+        # --- Prepare to start Routine "feedback" ---
+        # create an object to store info about Routine feedback
+        feedback = data.Routine(
+            name='feedback',
+            components=[feedback_text, fix],
+        )
+        feedback.status = NOT_STARTED
+        continueRoutine = True
+        # update component parameters for each repeat
+        # Run 'Begin Routine' code from code_8
+        if press_practice.corr:
+            fb_text = "Correct"
+            fb_color = "green"
+        else:
+            if stimulus == "X":
+                fb_text = "Wrong - don't press when X appears"
+            else:
+                fb_text = "Missed - press [Space] when O appears"
+            fb_color = "darkred"
+        feedback_text.setColor(fb_color, colorSpace='rgb')
+        feedback_text.setText(fb_text)
+        # store start times for feedback
+        feedback.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
+        feedback.tStart = globalClock.getTime(format='float')
+        feedback.status = STARTED
+        thisExp.addData('feedback.started', feedback.tStart)
+        feedback.maxDuration = None
+        # keep track of which components have finished
+        feedbackComponents = feedback.components
+        for thisComponent in feedback.components:
+            thisComponent.tStart = None
+            thisComponent.tStop = None
+            thisComponent.tStartRefresh = None
+            thisComponent.tStopRefresh = None
+            if hasattr(thisComponent, 'status'):
+                thisComponent.status = NOT_STARTED
+        # reset timers
+        t = 0
+        _timeToFirstFrame = win.getFutureFlipTime(clock="now")
+        frameN = -1
+        
+        # --- Run Routine "feedback" ---
+        thisExp.currentRoutine = feedback
+        feedback.forceEnded = routineForceEnded = not continueRoutine
+        while continueRoutine and routineTimer.getTime() < 1.8:
+            # if trial has changed, end Routine now
+            if hasattr(thisPractice_loop, 'status') and thisPractice_loop.status == STOPPING:
+                continueRoutine = False
+            # get current time
+            t = routineTimer.getTime()
+            tThisFlip = win.getFutureFlipTime(clock=routineTimer)
+            tThisFlipGlobal = win.getFutureFlipTime(clock=None)
+            frameN = frameN + 1  # number of completed frames (so 0 is the first frame)
+            # update/draw components on each frame
+            
+            # *feedback_text* updates
+            
+            # if feedback_text is starting this frame...
+            if feedback_text.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+                # keep track of start time/frame for later
+                feedback_text.frameNStart = frameN  # exact frame index
+                feedback_text.tStart = t  # local t and not account for scr refresh
+                feedback_text.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(feedback_text, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'feedback_text.started')
+                # update status
+                feedback_text.status = STARTED
+                feedback_text.setAutoDraw(True)
+            
+            # if feedback_text is active this frame...
+            if feedback_text.status == STARTED:
+                # update params
+                pass
+            
+            # if feedback_text is stopping this frame...
+            if feedback_text.status == STARTED:
+                # is it time to stop? (based on global clock, using actual start)
+                if tThisFlipGlobal > feedback_text.tStartRefresh + 1.0-frameTolerance:
+                    # keep track of stop time/frame for later
+                    feedback_text.tStop = t  # not accounting for scr refresh
+                    feedback_text.tStopRefresh = tThisFlipGlobal  # on global time
+                    feedback_text.frameNStop = frameN  # exact frame index
+                    # add timestamp to datafile
+                    thisExp.timestampOnFlip(win, 'feedback_text.stopped')
+                    # update status
+                    feedback_text.status = FINISHED
+                    feedback_text.setAutoDraw(False)
+            
+            # *fix* updates
+            
+            # if fix is starting this frame...
+            if fix.status == NOT_STARTED and tThisFlip >= 1-frameTolerance:
+                # keep track of start time/frame for later
+                fix.frameNStart = frameN  # exact frame index
+                fix.tStart = t  # local t and not account for scr refresh
+                fix.tStartRefresh = tThisFlipGlobal  # on global time
+                win.timeOnFlip(fix, 'tStartRefresh')  # time at next scr refresh
+                # add timestamp to datafile
+                thisExp.timestampOnFlip(win, 'fix.started')
+                # update status
+                fix.status = STARTED
+                fix.setAutoDraw(True)
+            
+            # if fix is active this frame...
+            if fix.status == STARTED:
+                # update params
+                pass
+            
+            # if fix is stopping this frame...
+            if fix.status == STARTED:
+                # is it time to stop? (based on global clock, using actual start)
+                if tThisFlipGlobal > fix.tStartRefresh + 0.8-frameTolerance:
+                    # keep track of stop time/frame for later
+                    fix.tStop = t  # not accounting for scr refresh
+                    fix.tStopRefresh = tThisFlipGlobal  # on global time
+                    fix.frameNStop = frameN  # exact frame index
+                    # add timestamp to datafile
+                    thisExp.timestampOnFlip(win, 'fix.stopped')
+                    # update status
+                    fix.status = FINISHED
+                    fix.setAutoDraw(False)
+            
+            # check for quit (typically the Esc key)
+            if defaultKeyboard.getKeys(keyList=["escape"]):
+                thisExp.status = FINISHED
+            if thisExp.status == FINISHED or endExpNow:
+                endExperiment(thisExp, win=win)
+                return
+            # pause experiment here if requested
+            if thisExp.status == PAUSED:
+                pauseExperiment(
+                    thisExp=thisExp, 
+                    win=win, 
+                    timers=[routineTimer, globalClock], 
+                    currentRoutine=feedback,
+                )
+                # skip the frame we paused on
+                continue
+            
+            # has a Component requested the Routine to end?
+            if not continueRoutine:
+                feedback.forceEnded = routineForceEnded = True
+            # has the Routine been forcibly ended?
+            if feedback.forceEnded or routineForceEnded:
+                break
+            # has every Component finished?
+            continueRoutine = False
+            for thisComponent in feedback.components:
+                if hasattr(thisComponent, "status") and thisComponent.status != FINISHED:
+                    continueRoutine = True
+                    break  # at least one component has not yet finished
+            
+            # refresh the screen
+            if continueRoutine:  # don't flip if this routine is over or we'll get a blank screen
+                win.flip()
+        
+        # --- Ending Routine "feedback" ---
+        for thisComponent in feedback.components:
+            if hasattr(thisComponent, "setAutoDraw"):
+                thisComponent.setAutoDraw(False)
+        # store stop times for feedback
+        feedback.tStop = globalClock.getTime(format='float')
+        feedback.tStopRefresh = tThisFlipGlobal
+        thisExp.addData('feedback.stopped', feedback.tStop)
+        # using non-slip timing so subtract the expected duration of this Routine (unless ended on request)
+        if feedback.maxDurationReached:
+            routineTimer.addTime(-feedback.maxDuration)
+        elif feedback.forceEnded:
+            routineTimer.reset()
+        else:
+            routineTimer.addTime(-1.800000)
         # mark thisPractice_loop as finished
         if hasattr(thisPractice_loop, 'status'):
             thisPractice_loop.status = FINISHED
@@ -1512,7 +1715,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     # --- Run Routine "little_break_before_start" ---
     thisExp.currentRoutine = little_break_before_start
     little_break_before_start.forceEnded = routineForceEnded = not continueRoutine
-    while continueRoutine and routineTimer.getTime() < 20.0:
+    while continueRoutine and routineTimer.getTime() < 10.0:
         # get current time
         t = routineTimer.getTime()
         tThisFlip = win.getFutureFlipTime(clock=routineTimer)
@@ -1543,7 +1746,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         # if before_1_text is stopping this frame...
         if before_1_text.status == STARTED:
             # is it time to stop? (based on global clock, using actual start)
-            if tThisFlipGlobal > before_1_text.tStartRefresh + 20-frameTolerance:
+            if tThisFlipGlobal > before_1_text.tStartRefresh + 10-frameTolerance:
                 # keep track of stop time/frame for later
                 before_1_text.tStop = t  # not accounting for scr refresh
                 before_1_text.tStopRefresh = tThisFlipGlobal  # on global time
@@ -1602,7 +1805,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     elif little_break_before_start.forceEnded:
         routineTimer.reset()
     else:
-        routineTimer.addTime(-20.000000)
+        routineTimer.addTime(-10.000000)
     thisExp.nextEntry()
     
     # --- Prepare to start Routine "press_to_begin_1" ---
