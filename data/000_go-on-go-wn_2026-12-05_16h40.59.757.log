@@ -1,0 +1,177 @@
+11.1227 	WARNING 	Trailing spaces were removed from the data file path 'C:\Users\talb\Desktop\experiment_white_noise\actual_experiment\data/000_go-on-go-wn_2026-12-05_16h40.59.757', it will be saved as 'C:\Users\talb\Desktop\experiment_white_noise\actual_experiment\data\000_go-on-go-wn_2026-12-05_16h40.59.757'.
+11.1254 	INFO 	Loaded monitor calibration from ['2026_11_22 16:40']
+11.1680 	WARNING 	User requested fullscreen with size [1024  768], but screen is actually [1920, 1200]. Using actual size
+13.3596 	INFO 	Using renderer 'Intel(R) Arc(TM) Graphics' for graphics
+13.3596 	INFO 	OpenGL version supported by driver is 4..
+13.4583 	EXP 	Created window1 = Window(allowGUI=False, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x000001612580CFD0>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x000001612580D030>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0.    , 0.    , 0.2431]), colorSpace='rgb', depthBits=8, fullscr=True, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x00000161257996C0>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(0.0), np.float64(0.0)], screen=0, size=array([1920, 1200]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+13.4584 	EXP 	window1: backgroundImage = ''
+13.4584 	EXP 	window1: backgroundFit = 'fill'
+13.8106 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+13.8107 	EXP 	window1: recordFrameIntervals = False
+13.9527 	EXP 	window1: recordFrameIntervals = True
+15.6198 	EXP 	window1: recordFrameIntervals = False
+15.6198 	EXP 	Screen (0) actual frame rate measured at 59.94Hz
+15.8754 	INFO 	keyboard.Keyboard is using ptb backend.
+16.1970 	INFO 	New audio device 7 with handle 0 opened as PortAudio stream:
+16.1971 	INFO 	For 2 channels Playback: Audio subsystem is Windows WASAPI, Audio device name is Headset Earphone (Jabra Evolve 65)
+16.1971 	INFO 	Real samplerate 48000.000000 Hz. Input latency 0.000000 msecs, Output latency 22.000000 msecs.
+16.1971 	INFO 	Created stream for speaker device: Headset Earphone (Jabra Evolve 65) (7.0)
+16.2018 	EXP 	go-on-go-wn: status = STARTED
+16.4850 	EXP 	Created intro_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.09), italic=False, languageStyle='LTR', name='intro_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='Welcome! \n\nPress SPACE to continue', units='height', win=Window(...), wrapWidth=1)
+16.5217 	INFO 	Loaded psychtoolbox audio version 3.0.19.696976569
+16.5275 	INFO 	Created stream for speaker device: Headset Earphone (Jabra Evolve 65) (7.0)
+16.5294 	EXP 	: sampleRate = 48000
+16.5294 	EXP 	: channels = None
+16.5326 	EXP 	: sampleRate = 44100
+17.7081 	INFO 	Resampled audio from 44100Hz to 48000Hz using method 'default'.
+17.7965 	INFO 	Created stream for speaker device: Headset Earphone (Jabra Evolve 65) (7.0)
+17.7995 	EXP 	: sampleRate = 48000
+17.7996 	EXP 	: channels = None
+17.8006 	EXP 	: sampleRate = 44100
+18.8573 	INFO 	Resampled audio from 44100Hz to 48000Hz using method 'default'.
+19.0296 	EXP 	Created instructions_image = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='instructions_image.jpg', interpolate=True, mask=None, maskParams=None, name='instructions_image', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1.6, 0.9]), texRes=128.0, units='height', win=Window(...))
+19.0310 	EXP 	Created countdown_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.2, italic=False, languageStyle='LTR', name='countdown_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+19.0351 	EXP 	Created text_4 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.1), italic=False, languageStyle='LTR', name='text_4', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='+', units='height', win=Window(...), wrapWidth=1)
+19.0360 	EXP 	Created practice_xo = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.35, italic=False, languageStyle='LTR', name='practice_xo', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+19.0365 	EXP 	Created fixation_p = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='fixation_p', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+19.0371 	EXP 	Created feedback_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='feedback_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+19.0390 	EXP 	Created fix = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.1), italic=False, languageStyle='LTR', name='fix', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='+', units='height', win=Window(...), wrapWidth=1)
+19.0593 	EXP 	Created before_1_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.075), italic=False, languageStyle='LTR', name='before_1_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+19.0718 	EXP 	Created text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.09), italic=False, languageStyle='LTR', name='text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='Ready to begin!\n\nPress SPACE to start.', units='height', win=Window(...), wrapWidth=1)
+19.0727 	EXP 	Created countdown_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.2, italic=False, languageStyle='LTR', name='countdown_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+19.0757 	EXP 	Created text_5 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.1), italic=False, languageStyle='LTR', name='text_5', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='+', units='height', win=Window(...), wrapWidth=1)
+19.0763 	EXP 	Created block1_XO = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.35, italic=False, languageStyle='LTR', name='block1_XO', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+19.0769 	EXP 	Created fixation1 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='fixation1', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+19.0853 	EXP 	Created break_between = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.09), italic=False, languageStyle='LTR', name='break_between', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+19.0915 	EXP 	Created text_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.09), italic=False, languageStyle='LTR', name='text_2', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+19.0920 	EXP 	Created countdown_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.2, italic=False, languageStyle='LTR', name='countdown_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+19.0937 	EXP 	Created text_7 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.1), italic=False, languageStyle='LTR', name='text_7', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='+', units='height', win=Window(...), wrapWidth=1)
+19.0941 	EXP 	Created block2_XO = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.35, italic=False, languageStyle='LTR', name='block2_XO', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+19.0947 	EXP 	Created fixation2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='fixation2', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+19.1012 	EXP 	Created text_6 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.09), italic=False, languageStyle='LTR', name='text_6', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='Done!\nThank you for your time!', units='height', win=Window(...), wrapWidth=1)
+0.0063 	INFO 	Keyboard events cleared
+0.0062 	EXP 	intro_text: autoDraw = True
+4.9066 	EXP 	Device response: <KeyPress from None: t=4.810961900046095, value=space, duration=None>
+4.9067 	EXP 	Device response: <KeyPress from None: t=4.810961900046095, value=space, duration=0.05246410006657243>
+4.9087 	DATA 	Keypress: space
+4.9116 	INFO 	Keyboard events cleared
+4.9116 	EXP 	intro_text: autoDraw = False
+4.9116 	EXP 	instructions_image: autoDraw = True
+15.3851 	EXP 	Device response: <KeyPress from None: t=15.373739900067449, value=space, duration=None>
+15.3984 	EXP 	Imported countdown.csv as conditions, 3 conditions, 1 params
+15.3987 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'count_nums': np.int64(3), 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+15.4247 	DATA 	Keypress: space
+15.4266 	EXP 	instructions_image: autoDraw = False
+15.4266 	EXP 	countdown_text: height = np.float64(0.2)
+15.4266 	EXP 	countdown_text: height = np.float64(0.2)
+15.4266 	EXP 	countdown_text: height = np.float64(0.2)
+15.4266 	EXP 	countdown_text: text = np.int64(3)
+15.4266 	EXP 	countdown_text: autoDraw = True
+15.4669 	EXP 	Device response: <KeyPress from None: t=15.373739900067449, value=space, duration=0.09244189993478358>
+16.4000 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'count_nums': np.int64(2), 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+16.4163 	EXP 	countdown_text: autoDraw = False
+16.4163 	EXP 	countdown_text: height = np.float64(0.2)
+16.4163 	EXP 	countdown_text: height = np.float64(0.2)
+16.4163 	EXP 	countdown_text: height = np.float64(0.2)
+16.4163 	EXP 	countdown_text: text = np.int64(2)
+16.4163 	EXP 	countdown_text: autoDraw = True
+17.4000 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'count_nums': np.int64(1), 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+17.4164 	EXP 	countdown_text: autoDraw = False
+17.4164 	EXP 	countdown_text: height = np.float64(0.2)
+17.4164 	EXP 	countdown_text: height = np.float64(0.2)
+17.4164 	EXP 	countdown_text: height = np.float64(0.2)
+17.4164 	EXP 	countdown_text: text = np.int64(1)
+17.4164 	EXP 	countdown_text: autoDraw = True
+18.4163 	EXP 	countdown_text: autoDraw = False
+18.4163 	EXP 	text_4: autoDraw = True
+19.8892 	EXP 	Imported practice_conditions.csv as conditions, 16 conditions, 4 params
+19.8895 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'isi_duration': np.float64(0.41), 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+19.9124 	INFO 	Keyboard events cleared
+19.9123 	EXP 	text_4: autoDraw = False
+19.9123 	EXP 	practice_xo: height = np.float64(0.35)
+19.9123 	EXP 	practice_xo: height = np.float64(0.35)
+19.9123 	EXP 	practice_xo: height = np.float64(0.35)
+19.9123 	EXP 	practice_xo: text = 'O'
+19.9123 	EXP 	fixation_p: height = np.float64(0.1)
+19.9123 	EXP 	fixation_p: height = np.float64(0.1)
+19.9123 	EXP 	fixation_p: height = np.float64(0.1)
+19.9123 	EXP 	fixation_p: text = '+'
+19.9123 	EXP 	practice_xo: autoDraw = True
+20.2828 	EXP 	fixation_p: autoDraw = True
+20.2994 	EXP 	practice_xo: autoDraw = False
+21.9260 	EXP 	practice_xo: autoDraw = False
+21.9260 	EXP 	fixation_p: autoDraw = False
+21.9260 	EXP 	feedback_text: foreColor = <psychopy.colors.Color: darkred, alpha=1.0>
+21.9260 	EXP 	feedback_text: height = np.float64(0.05)
+21.9260 	EXP 	feedback_text: height = np.float64(0.05)
+21.9260 	EXP 	feedback_text: height = np.float64(0.05)
+21.9260 	EXP 	feedback_text: text = 'Missed - press [Space] when O appears'
+21.9260 	EXP 	feedback_text: autoDraw = True
+22.8994 	EXP 	fix: autoDraw = True
+22.9328 	EXP 	feedback_text: autoDraw = False
+23.6837 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'isi_duration': np.float64(0.73), 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+23.6997 	INFO 	Keyboard events cleared
+23.6996 	EXP 	fix: autoDraw = False
+23.6996 	EXP 	feedback_text: autoDraw = False
+23.6996 	EXP 	fix: autoDraw = False
+23.6996 	EXP 	practice_xo: text = 'O'
+23.6996 	EXP 	fixation_p: text = '+'
+23.6996 	EXP 	practice_xo: autoDraw = True
+23.9507 	EXP 	Device response: <KeyPress from None: t=23.950341199990362, value=space, duration=None>
+23.9574 	DATA 	Keypress: space
+23.9663 	EXP 	practice_xo: autoDraw = False
+23.9663 	EXP 	fixation_p: autoDraw = False
+23.9663 	EXP 	feedback_text: foreColor = <psychopy.colors.Color: green, alpha=1.0>
+23.9663 	EXP 	feedback_text: height = np.float64(0.05)
+23.9663 	EXP 	feedback_text: height = np.float64(0.05)
+23.9663 	EXP 	feedback_text: height = np.float64(0.05)
+23.9663 	EXP 	feedback_text: text = 'Correct'
+23.9663 	EXP 	feedback_text: autoDraw = True
+24.0329 	EXP 	Device response: <KeyPress from None: t=23.950341199990362, value=space, duration=0.07886580005288124>
+24.9498 	EXP 	fix: autoDraw = True
+24.9666 	EXP 	feedback_text: autoDraw = False
+25.7330 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'stimulus': 'O', 'trial_type': 'go', 'corrAns': 'space', 'isi_duration': np.float64(0.57), 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+25.7490 	EXP 	fix: autoDraw = False
+25.7490 	EXP 	feedback_text: autoDraw = False
+25.7490 	EXP 	fix: autoDraw = False
+25.7490 	EXP 	practice_xo: text = 'O'
+25.7490 	EXP 	fixation_p: text = '+'
+25.7663 	INFO 	Keyboard events cleared
+25.7661 	EXP 	practice_xo: autoDraw = True
+26.1170 	EXP 	Device response: <KeyPress from None: t=26.116080400068313, value=space, duration=None>
+26.1218 	DATA 	Keypress: space
+26.1327 	EXP 	practice_xo: autoDraw = False
+26.1327 	EXP 	fixation_p: autoDraw = False
+26.1327 	EXP 	feedback_text: foreColor = <psychopy.colors.Color: green, alpha=1.0>
+26.1327 	EXP 	feedback_text: text = 'Correct'
+26.1327 	EXP 	feedback_text: autoDraw = True
+26.2331 	EXP 	Device response: <KeyPress from None: t=26.116080400068313, value=space, duration=0.11209409986622632>
+27.1324 	EXP 	feedback_text: autoDraw = False
+27.1324 	EXP 	fix: autoDraw = True
+27.9166 	EXP 	New trial (rep=0, index=3): <Trial 3 (3 in rep 0) data={'stimulus': 'X', 'trial_type': 'nogo', 'corrAns': None, 'isi_duration': np.float64(0.7), 'thisN': 3, 'thisTrialN': 3, 'thisRepN': 0}>
+27.9327 	INFO 	Keyboard events cleared
+27.9325 	EXP 	fix: autoDraw = False
+27.9325 	EXP 	feedback_text: autoDraw = False
+27.9325 	EXP 	fix: autoDraw = False
+27.9325 	EXP 	practice_xo: height = np.float64(0.35)
+27.9325 	EXP 	practice_xo: height = np.float64(0.35)
+27.9325 	EXP 	practice_xo: height = np.float64(0.35)
+27.9325 	EXP 	practice_xo: text = 'X'
+27.9325 	EXP 	fixation_p: text = '+'
+27.9325 	EXP 	practice_xo: autoDraw = True
+28.3159 	EXP 	practice_xo: autoDraw = False
+28.3159 	EXP 	fixation_p: autoDraw = True
+29.9335 	EXP 	practice_xo: autoDraw = False
+29.9335 	EXP 	fixation_p: autoDraw = False
+29.9335 	EXP 	feedback_text: foreColor = <psychopy.colors.Color: green, alpha=1.0>
+29.9335 	EXP 	feedback_text: text = 'Correct'
+29.9335 	EXP 	feedback_text: autoDraw = True
+30.4496 	EXP 	Device response: <KeyPress from None: t=30.445036499993876, value=escape, duration=None>
+30.4506 	DATA 	Keypress: escape
+30.5349 	EXP 	Device response: <KeyPress from None: t=30.445036499993876, value=escape, duration=0.0848129999358207>
+30.5350 	EXP 	go-on-go-wn: status = STOPPED
+30.5507 	EXP 	feedback_text: autoDraw = False
+30.5510 	EXP 	go-on-go-wn: status = STOPPED
+30.5688 	INFO 	saved data to 'C:\\Users\\talb\\Desktop\\experiment_white_noise\\actual_experiment\\data\\000_go-on-go-wn_2026-12-05_16h40.59.757.csv'
+30.5717 	INFO 	saved data to C:\Users\talb\Desktop\experiment_white_noise\actual_experiment\data\000_go-on-go-wn_2026-12-05_16h40.59.757.psydat
+32.2501 	INFO 	Stopping keyboard key buffers.
