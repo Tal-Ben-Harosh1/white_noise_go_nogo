@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>מדריך מרכזי לשיטות, עיבוד מקדים ותוצאות הניתוח</title>
+<style>
+  @page {
+    size: A4;
+    margin: 2.5cm;
+  }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11pt;
+    line-height: 1.35;
+    color: #1F2933;
+    direction: rtl;
+    text-align: right;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 20px 28px;
+    background-color: #FFFFFF;
+  }
+  .header-box {
+    background-color: #EBF5FB;
+    border-right: 6px solid #1B4F72;
+    padding: 16px 20px;
+    margin-bottom: 22px;
+    border-radius: 4px;
+  }
+  .header-box h1 {
+    margin: 0 0 8px 0;
+    font-size: 18pt;
+    color: #154360;
+    border: none;
+    padding: 0;
+  }
+  .header-box p {
+    margin: 4px 0;
+    font-size: 10.5pt;
+    color: #2C3E50;
+  }
+  h2 {
+    font-size: 14pt;
+    color: #154360;
+    border-bottom: 2px solid #2E86C1;
+    padding-bottom: 4px;
+    margin-top: 26px;
+    margin-bottom: 10px;
+  }
+  h3 {
+    font-size: 12pt;
+    color: #1F618D;
+    margin-top: 18px;
+    margin-bottom: 6px;
+  }
+  p {
+    margin: 6px 0 10px 0;
+  }
+  ul, ol {
+    margin: 6px 0 12px 0;
+    padding-right: 22px;
+  }
+  li {
+    margin-bottom: 5px;
+  }
+  .callout {
+    background-color: #F4F8FB;
+    border-right: 4px solid #2E86C1;
+    padding: 12px 16px;
+    margin: 14px 0;
+    border-radius: 3px;
+  }
+  .callout-sig {
+    background-color: #EAFAF1;
+    border-right: 4px solid #1E8449;
+    padding: 12px 16px;
+    margin: 14px 0;
+    border-radius: 3px;
+  }
+  .callout-warn {
+    background-color: #FEF9E7;
+    border-right: 4px solid #B7950B;
+    padding: 12px 16px;
+    margin: 14px 0;
+    border-radius: 3px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 18px 0;
+    font-size: 10pt;
+    direction: rtl;
+  }
+  th {
+    background-color: #1B4F72;
+    color: #FFFFFF;
+    font-weight: bold;
+    padding: 8px 10px;
+    border: 1px solid #1B4F72;
+    text-align: center;
+  }
+  td {
+    padding: 7px 10px;
+    border: 1px solid #BDC3C7;
+    text-align: center;
+  }
+  tr:nth-child(even) td {
+    background-color: #F8F9F9;
+  }
+  tr.total-row td {
+    background-color: #EBF5FB;
+    font-weight: bold;
+  }
+  td.right-cell {
+    text-align: right;
+  }
+  .ltr {
+    direction: ltr;
+    unicode-bidi: embed;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 9.8pt;
+  }
+  .stat {
+    direction: ltr;
+    unicode-bidi: embed;
+    font-weight: bold;
+    color: #154360;
+  }
+  .sig-badge {
+    background-color: #1E8449;
+    color: #FFFFFF;
+    padding: 1px 7px;
+    border-radius: 3px;
+    font-size: 9pt;
+    font-weight: bold;
+  }
+  .ns-badge {
+    background-color: #7F8C8D;
+    color: #FFFFFF;
+    padding: 1px 7px;
+    border-radius: 3px;
+    font-size: 9pt;
+    font-weight: bold;
+  }
+  .fig-block {
+    margin: 16px 0 22px 0;
+    text-align: center;
+    page-break-inside: avoid;
+  }
+  .fig-block img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #D5D8DC;
+    padding: 4px;
+    background: #FFFFFF;
+  }
+  .fig-caption {
+    font-size: 9.5pt;
+    color: #34495E;
+    text-align: right;
+    margin-top: 6px;
+    line-height: 1.35;
+  }
+  .fig-caption-en {
+    font-size: 9pt;
+    color: #566573;
+    direction: ltr;
+    text-align: left;
+    margin-top: 3px;
+  }
+  .refs p {
+    direction: ltr;
+    text-align: left;
+    font-size: 9.5pt;
+    padding-left: 24px;
+    text-indent: -24px;
+    margin-bottom: 7px;
+  }
+  a {
+    color: #1F618D;
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+<div class="header-box">
+  <h1>תיעוד מתודולוגי, עיבוד מקדים ותוצאות הניתוח</h1>
+  <p><strong>שאלת המחקר:</strong> באיזה אופן גברים ונשים שונים זה מזה ביכולות האינהיביציה שלהם בעת חשיפה לרעש לבן בשתי עוצמות שונות (45 dB מול 65 dB)?</p>
+  <p><strong>מגישות:</strong> שלי אגייב, מיה אלמוג, טל בן הרוש</p>
+  <p><strong>קבצים נלווים בתיקיית <span class="ltr">analysis/</span>:</strong> קוד שחזור מלא (<span class="ltr">run_analysis.py</span>), דאטה מאוחד (<span class="ltr">unified_data.xlsx</span> / <span class="ltr">unified_data.csv</span>), יומן טריאלים שהוסרו (<span class="ltr">excluded_go_rt_trials.csv</span>)</p>
+</div>
+
+<h2>1. משתתפים ומבנה המדגם (Methods — 2.1)</h2>
+<ul>
+  <li><strong>מספר משתתפים שנאספו ונכללו בניתוח:</strong> <span class="stat">N = 22</span> (לא הוצא אף משתתף; המספר <span class="ltr">010</span> דולג במספור בלבד).</li>
+  <li><strong>חלוקה לפי מין וסדר הצגת התנאים (Counterbalancing):</strong>
+    <ul>
+      <li><strong>נשים (<span class="ltr">n = 12</span>):</strong> 7 התחילו ב-<span class="ltr">45 dB</span> (<span class="ltr">45→65</span>), ו-5 התחילו ב-<span class="ltr">65 dB</span> (<span class="ltr">65→45</span>).</li>
+      <li><strong>גברים (<span class="ltr">n = 10</span>):</strong> 5 התחילו ב-<span class="ltr">45 dB</span> (<span class="ltr">45→65</span>), ו-5 התחילו ב-<span class="ltr">65 dB</span> (<span class="ltr">65→45</span>).</li>
+    </ul>
+  </li>
+  <li><strong>מבנה הנתונים:</strong> 240 טריאלים תקינים לכל משתתף (120 בכל בלוק: 96 גירויי <span class="ltr">Go</span> [80%] ו-24 גירויי <span class="ltr">No-Go</span> [20%]), ובסך הכול <strong>5,280 טריאלים</strong>.</li>
+  <li><strong>בדיקת תקינות ברמת המשתתף:</strong> דיוק <span class="ltr">Go</span> נע בין <strong>94.3% ל-100%</strong> (ממוצע כולל 99.3%, 29 פספוסים בלבד מתוך 4,224 טריאלי <span class="ltr">Go</span>), ודיוק <span class="ltr">No-Go</span> נע בין <strong>60.4% ל-97.9%</strong> (ממוצע 79.5%) — עדות לכך שכלל המשתתפים הבינו את המטלה ושלא נוצר אפקט תקרה/רצפה במדד האינהיביציה.</li>
+</ul>
+
+<h2>2. עיבוד מקדים וכללי סינון נתונים חריגים (Methods — 2.3)</h2>
+<ol>
+  <li><strong>גיבוי וניקוי טכני:</strong> הקבצים הגולמיים בתיקיית <span class="ltr">data</span> נשמרו כגיבוי. מקובצי <span class="ltr">clean-data</span> הוסרו שלבי ההוראות, האימון (16 טריאלים), הספירה לאחור ושורות ההפרדה הריקות שבין בלוק 1 ל-2.</li>
+  <li><strong>סינון פיזיולוגי תחתון ל-<span class="ltr">Go RT</span> (<span class="ltr">RT &lt; 150 ms</span>):</strong>
+    <ul>
+      <li><strong>נימוק מדעי:</strong> לפי <strong>Luce (1986)</strong>, הסף הנוירו-פיזיולוגי המינימלי לזיהוי גירוי חזותי וביצוע תגובה מוטורית <em>פשוטה</em> (ללא החלטה) הוא כ-<span class="ltr">100 ms</span>. מאחר שבמטלת <strong>Go/No-Go</strong> נדרש <strong>גם לזהות הופעת גירוי וגם לזהות את סוג הגירוי (<span class="ltr">O</span> מול <span class="ltr">X</span>)</strong> לפני הלחיצה, נקבע סף פיזיולוגי תחתון של <strong><span class="ltr">150 ms</span></strong> להסרת תגובות ניחוש מקדימות (<em>anticipatory responses</em>) (<a href="https://doi.org/10.1007/BF03395630">Whelan, 2008</a>; <a href="https://doi.org/10.1037/0033-2909.114.3.510">Ratcliff, 1993</a>).</li>
+      <li><strong>אימות אמפירי בנתונים ("פער טבעי"):</strong> מתוך 4,195 טריאלי <span class="ltr">Go</span> נכונים נמצאו <strong>6 טריאלים מתחת ל-<span class="ltr">100 ms</span></strong> (המהיר ביותר <span class="ltr">11.4 ms</span>), עוד <strong>4 טריאלים בין <span class="ltr">101–147 ms</span></strong>, ו<strong>אף לא טריאל אחד בין <span class="ltr">147 ms</span> ל-<span class="ltr">170 ms</span></strong>. הפער הטבעי מאשר כי <span class="ltr">150 ms</span> מפריד במדויק בין לחיצות ניחוש לבין תגובות אמיתיות.</li>
+      <li><strong>היקף ההסרה:</strong> הוסרו <strong>10 טריאלי <span class="ltr">Go</span> בלבד</strong> מתוך 4,195 (<strong><span class="ltr">0.24%</span></strong>), ונותרו 4,185 טריאלים תקינים לחישוב <span class="ltr">Go RT</span> (פירוט מלא בקובץ <span class="ltr">excluded_go_rt_trials.csv</span>). לא הוסרו טריאלים איטיים (מקסימום <span class="ltr">1,087 ms</span>, בתוך חלון התגובה התקין) כדי לא למחוק הסחות דעת קשביות אמיתיות.</li>
+    </ul>
+  </li>
+  <li><strong>שמירת כלל טריאלי ה-<span class="ltr">No-Go</span> (<span class="ltr">N = 1,056</span>, כולל 216 שגיאות עמלה):</strong> נבדקו 2 לחיצות שגויות מתחת ל-<span class="ltr">150 ms</span> (שתיהן אצל נבדק <span class="ltr">11</span>, בלוק 2, <span class="ltr">45 dB</span>, בזמנים <span class="ltr">94 ms</span> ו-<span class="ltr">109 ms</span>). בדיקת הטריאל הקודם הראתה כי בשני המקרים הנבדק כבר הגיב כרגיל לטריאל ה-<span class="ltr">O</span> הקודם (<span class="ltr">305 ms</span> ו-<span class="ltr">271 ms</span>), כך שאלו אינן גלישות תגובה מאוחרות אלא <strong>לחיצות ניחוש אימפולסיביות</strong> — ביטוי ישיר לכישלון אינהיביציה. לכן הן הושארו בניתוח.</li>
+  <li><strong>איחוד ל-<span class="ltr">Unified Data</span>:</strong> לכל משתתף חושבו כלל המדדים בשורה אחת (<span class="ltr">unified_data.xlsx</span>).</li>
+</ol>
+
+<div class="callout">
+  <strong>מה זה QQ-Plot ומהו מבחן Shapiro-Wilk (איור 0, פאנלים B–C)?</strong><br>
+  לפני שמריצים מבחנים פרמטריים כמו <strong>ANOVA</strong> או <strong>t-test</strong>, יש לוודא שהשאריות (או הפרשי המדידות בין התנאים) מתפלגות בקירוב נורמלית:
+  <ul>
+    <li><strong>QQ-Plot (Quantile–Quantile Plot):</strong> בדיקה ויזואלית שבה כל נקודה כחולה מייצגת משתתף אחד (<span class="ltr">N = 22</span>), מסודרים מהערך הנמוך לגבוה. ציר X מציג את האחוזונים התיאורטיים של התפלגות נורמלית מושלמת (<span class="ltr">Theoretical Quantiles</span>), וציר Y מציג את השאריות האמיתיות במדגם (<span class="ltr">Sample Residuals</span>). כשהנקודות יושבות קרוב לקו האדום הישר — ההתפלגות נורמלית; עקמומיות חזקה הרחק מהקו מעידה על הפרת נורמליות.</li>
+    <li><strong>מבחן Shapiro-Wilk:</strong> בדיקה סטטיסטית לנורמליות שבה השערת האפס (<span class="ltr">H<sub>0</sub></span>) היא <em>"ההתפלגות נורמלית"</em>. לכן <strong>הפוך ממבחנים רגילים — כאן רוצים <span class="stat">p &gt; 0.05</span></strong> (כלומר אי-דחיית הנחת הנורמליות). אם <span class="ltr">p ≤ 0.05</span>, יש להשתמש (או לאמת) במבחן לא-פרמטרי (<span class="ltr">Wilcoxon</span> לתלויים, <span class="ltr">Mann-Whitney U</span> לבלתי תלויים).</li>
+    <li><strong>בנתונים שלנו:</strong> בשתי האנליזות המרכזיות הנקודות צמודות לקו האדום ומבחן <span class="ltr">Shapiro-Wilk</span> תקין — דיוק <span class="ltr">No-Go</span> (<span class="stat">W = 0.974, p = .795</span>) ו-<span class="ltr">Go RT</span> (<span class="stat">W = 0.936, p = .165</span>) — כך שהנחת הנורמליות ל-ANOVA מתקיימת.</li>
+  </ul>
+</div>
+
+<div class="fig-block">
+  <img src="figures/fig0_preprocessing_and_assumptions.png" alt="Figure 0">
+  <div class="fig-caption"><strong>איור 0:</strong> (A) התפלגות זמני התגובה ב-<span class="ltr">Go</span>, סימון 10 הטריאלים שהוסרו מתחת לסף <span class="ltr">150 ms</span> (משולשים אדומים + חלון זום <span class="ltr">0–215 ms</span>) והפער הטבעי (<span class="ltr">147–170 ms</span>); (B–C) גרפי QQ-plot לבדיקת נורמליות השאריות בדיוק <span class="ltr">No-Go</span> (<span class="ltr">p = .795</span>) וב-<span class="ltr">Go RT</span> (<span class="ltr">p = .165</span>).</div>
+  <div class="fig-caption-en">Figure 0: (A) Go RT distribution with the 150 ms physiological cutoff, zoom inset (0–215 ms) showing the 10 excluded trials and natural 147–170 ms gap; (B–C) Normality QQ-plots of within-subject residuals for No-Go accuracy and Go RT.</div>
+</div>
+
+<h2>3. הצדקה מדעית וסטטיסטית לאנליזות (Methods — 2.4)</h2>
+<table>
+  <thead>
+    <tr>
+      <th>סוג האנליזה</th>
+      <th>המדד וההשוואה</th>
+      <th>מבחן סטטיסטי</th>
+      <th>הצדקה מחקרית ומתודולוגית</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>מתוכננת 1</strong><br>(השערות 1–3)</td>
+      <td>דיוק ב-<span class="ltr">No-Go</span> (%)<br>רעש (<span class="ltr">45</span> מול <span class="ltr">65</span>) × מין</td>
+      <td><span class="ltr">2×2 Mixed ANOVA</span><br>+ אימות לא-פרמטרי</td>
+      <td class="right-cell">המדד הישיר לאינהיביציית תגובה תחת 80% <span class="ltr">Go</span> (<a href="https://doi.org/10.1111/psyp.12871">Wessel, 2018</a>; <a href="https://doi.org/10.1007/s10508-017-1010-9">Sjoberg &amp; Cole, 2018</a>) ולתחזית מודל MBA (<a href="https://doi.org/10.1037/0033-295X.114.4.1047">Sikström &amp; Söderlund, 2007</a>). Mixed ANOVA מונע ניפוח שגיאה מסוג I ובוחן אינטראקציה.</td>
+    </tr>
+    <tr>
+      <td><strong>מתוכננת 2</strong><br>(השערות 1–3)</td>
+      <td>זמן תגובה <span class="ltr">Go RT</span> (מ"ש)<br>רעש (<span class="ltr">45</span> מול <span class="ltr">65</span>) × מין</td>
+      <td><span class="ltr">2×2 Mixed ANOVA</span><br>+ אימות לא-פרמטרי</td>
+      <td class="right-cell">מודד מהירות עיבוד ומוכנות מוטורית, שולל שדיוק גבוה הושג רק מהאטה, ובודק את השערת היעדר הבדלי המין ב-<span class="ltr">Go</span> (Sjoberg &amp; Cole, 2018).</td>
+    </tr>
+    <tr>
+      <td><strong>מתוכננת 3</strong><br>(מנגנון)</td>
+      <td>קשר <span class="ltr">Go RT</span> ↔ דיוק <span class="ltr">No-Go</span><br>(כללי, לפי מין ולפי רעש)</td>
+      <td><span class="ltr">Pearson r</span> &amp; <span class="ltr">Spearman ρ</span></td>
+      <td class="right-cell">בוחן <strong>Speed–Accuracy Trade-off</strong>: האם הצלחה בבלימה מוסברת ע"י תגובה איטית יותר, והאם האסטרטגיה שונה בין גברים לנשים או תחת רעש חזק.</td>
+    </tr>
+    <tr>
+      <td><strong>בקרה 4</strong><br>(אקספלורטורית)</td>
+      <td>עייפות (<span class="ltr">Block 1</span> מול <span class="ltr">2</span>)<br>וסדר התחלה (<span class="ltr">45</span> מול <span class="ltr">65</span> ראשון)</td>
+      <td><span class="ltr">Paired t / Indep. t</span><br>+ <span class="ltr">2×2 Order×Noise ANOVA</span></td>
+      <td class="right-cell">בודק האם הייתה עייפות בין הבלוקים או אפקט שארית (Carryover) מהתחלה ברעש חזק, לוודא תקינות ה-Counterbalancing.</td>
+    </tr>
+    <tr>
+      <td><strong>אקספלורטורית 5</strong><br>(אפקט רצף)</td>
+      <td><span class="ltr">Go</span> אחרי <span class="ltr">No-Go</span> מול אחרי <span class="ltr">Go</span><br>(+ אחרי עצירה נכונה מול טעות)</td>
+      <td><span class="ltr">Paired t-test</span><br>+ <span class="ltr">Wilcoxon</span></td>
+      <td class="right-cell">בודק השפעת הטריאל הקודם על מהירות התגובה ומפריד בין <em>Post-Inhibition Slowing</em> לבין <em>Post-Error Slowing</em> (<a href="https://doi.org/10.3389/fpsyg.2011.00233">Danielmeier &amp; Ullsperger, 2011</a>).</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>4. תוצאות — סטטיסטיקה תיאורית ומבחנים (Results)</h2>
+
+<h3>א. טבלאות 2×2 — סטטיסטיקה תיאורית (Mean ± SD, Median)</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th colspan="5">טבלה 1: דיוק במטלת No-Go (%) לפי עוצמת רעש ומין</th>
+    </tr>
+    <tr>
+      <th>קבוצה</th>
+      <th>n</th>
+      <th>רעש מתון (45 dB)</th>
+      <th>רעש חזק (65 dB)</th>
+      <th>הפרש (45 − 65)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>נשים (Female)</strong></td>
+      <td>12</td>
+      <td><span class="ltr">82.64 ± 8.11%</span> (חציון 81.25%)</td>
+      <td><span class="ltr">79.17 ± 13.99%</span> (חציון 77.08%)</td>
+      <td><span class="ltr">+3.47%</span></td>
+    </tr>
+    <tr>
+      <td><strong>גברים (Male)</strong></td>
+      <td>10</td>
+      <td><span class="ltr">75.42 ± 14.36%</span> (חציון 75.00%)</td>
+      <td><span class="ltr">80.42 ± 14.97%</span> (חציון 83.33%)</td>
+      <td><span class="ltr">-5.00%</span></td>
+    </tr>
+    <tr class="total-row">
+      <td>סה"כ (Total)</td>
+      <td>22</td>
+      <td><span class="ltr">79.36 ± 11.68%</span> (חציון 79.17%)</td>
+      <td><span class="ltr">79.73 ± 14.10%</span> (חציון 79.17%)</td>
+      <td><span class="ltr">-0.38%</span></td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th colspan="5">טבלה 2: זמן תגובה במטלת Go (מ"ש, טריאלים נכונים ≥ 150 ms) לפי עוצמת רעש ומין</th>
+    </tr>
+    <tr>
+      <th>קבוצה</th>
+      <th>n</th>
+      <th>רעש מתון (45 dB)</th>
+      <th>רעש חזק (65 dB)</th>
+      <th>הפרש (65 − 45)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>נשים (Female)</strong></td>
+      <td>12</td>
+      <td><span class="ltr">342.9 ± 51.0 ms</span> (חציון 333.2)</td>
+      <td><span class="ltr">337.8 ± 51.4 ms</span> (חציון 327.8)</td>
+      <td><span class="ltr">-5.1 ms</span></td>
+    </tr>
+    <tr>
+      <td><strong>גברים (Male)</strong></td>
+      <td>10</td>
+      <td><span class="ltr">329.9 ± 39.2 ms</span> (חציון 320.6)</td>
+      <td><span class="ltr">334.8 ± 42.8 ms</span> (חציון 321.3)</td>
+      <td><span class="ltr">+4.9 ms</span></td>
+    </tr>
+    <tr class="total-row">
+      <td>סה"כ (Total)</td>
+      <td>22</td>
+      <td><span class="ltr">337.0 ± 45.4 ms</span> (חציון 328.6)</td>
+      <td><span class="ltr">336.4 ± 46.6 ms</span> (חציון 326.9)</td>
+      <td><span class="ltr">-0.6 ms</span></td>
+    </tr>
+  </tbody>
+</table>
+
+<p><em>הערה לגבי דיוק <span class="ltr">Go</span> (מדד תקינות):</em> נשים <span class="ltr">98.96 ± 2.13%</span> ב-45 dB ו-<span class="ltr">99.05 ± 1.57%</span> ב-65 dB; גברים <span class="ltr">99.58 ± 0.73%</span> ב-45 dB ו-<span class="ltr">99.79 ± 0.44%</span> ב-65 dB — אפקט תקרה של ~99.3% בשתי הקבוצות.</p>
+
+<h3>ב. אנליזה 1: דיוק ב-<span class="ltr">No-Go</span> (אינהיביציית תגובה) <span class="ns-badge">לא מובהק</span></h3>
+<ul>
+  <li><strong>בדיקת הנחות:</strong> הנחת הנורמליות מתקיימת בכל 4 התאים (<span class="ltr">Shapiro-Wilk p ≥ .071</span>) ובשאריות (<span class="ltr">p = .795</span> ו-<span class="ltr">p = .422</span>). מבחן <span class="ltr">Levene</span> לשוויון שונויות נמצא מובהק ב-<span class="ltr">45 dB</span> (<span class="ltr">F = 5.10, p = .035</span>) ולא מובהק ב-<span class="ltr">65 dB</span> (<span class="ltr">p = .585</span>); בוצע אימות לא-פרמטרי ואישר תוצאות זהות.</li>
+  <li><strong>אפקט עיקרי לרעש:</strong> <span class="stat">F(1, 20) = 0.07, p = .801, η<sub>p</sub>² = .003, ω<sub>p</sub>² = .000</span> (<span class="ltr">Wilcoxon W = 81.0, p = .844</span>).</li>
+  <li><strong>אפקט עיקרי למין:</strong> <span class="stat">F(1, 20) = 0.41, p = .531, η<sub>p</sub>² = .020, ω<sub>p</sub>² = .000</span> (<span class="ltr">Mann-Whitney U = 70.0, p = .530</span>).</li>
+  <li><strong>אינטראקציה (רעש × מין):</strong> <span class="stat">F(1, 20) = 2.00, p = .172, η<sub>p</sub>² = .091, ω<sub>p</sub>² = .044</span> — לא מובהקת סטטיסטית אך בעלת <strong>גודל אפקט תיאורי בינוני</strong>: ב-<span class="ltr">45 dB</span> נשים הובילו ב-<span class="ltr">+7.22%</span> (<span class="ltr">82.6%</span> מול <span class="ltr">75.4%</span>, <span class="ltr">d = 0.64, p = .153</span>), וב-<span class="ltr">65 dB</span> הפער נעלם (<span class="ltr">79.2%</span> מול <span class="ltr">80.4%</span>, <span class="ltr">d = -0.09, p = .842</span>) — דפוס התואם לכיוון השערה 3.</li>
+</ul>
+
+<div class="fig-block">
+  <img src="figures/fig1_nogo_accuracy_2x2.png" alt="Figure 1">
+  <div class="fig-caption"><strong>איור 1:</strong> יכולת אינהיביציה (אחוז דיוק ב-<span class="ltr">No-Go</span>) כתלות בעוצמת הרעש ובמין. (A) גרף אינטראקציה (ממוצע ± SEM); (B) תרשים Double Connected Scatter המציג את מסלול השינוי של כל משתתף בין 45 ל-65 dB.</div>
+  <div class="fig-caption-en">Figure 1: Response inhibition (No-Go accuracy %) by white noise level (45 vs. 65 dB) and gender (Female, n=12; Male, n=10). (A) 2×2 interaction plot (Mean ± SEM); (B) Double connected scatter of individual trajectories.</div>
+</div>
+
+<h3>ג. אנליזה 2: זמן תגובה ב-<span class="ltr">Go</span> (<span class="ltr">Go RT</span>) <span class="ns-badge">לא מובהק</span></h3>
+<ul>
+  <li><strong>בדיקת הנחות:</strong> שאריות נורמליות (<span class="ltr">Shapiro-Wilk p = .165</span> ו-<span class="ltr">p = .492</span>; תא גברים ב-65 dB סטה קלות <span class="ltr">p = .041</span> ואומת לא-פרמטרית). <span class="ltr">Levene</span> תקין (<span class="ltr">p = .346</span> ב-45 dB; <span class="ltr">p = .418</span> ב-65 dB).</li>
+  <li><strong>אפקט עיקרי לרעש:</strong> <span class="stat">F(1, 20) = 0.001, p = .980, η<sub>p</sub>² &lt; .001, ω<sub>p</sub>² = .000</span> (<span class="ltr">Wilcoxon p = 1.000</span>).</li>
+  <li><strong>אפקט עיקרי למין:</strong> <span class="stat">F(1, 20) = 0.16, p = .691, η<sub>p</sub>² = .008, ω<sub>p</sub>² = .000</span> (<span class="ltr">Mann-Whitney p = .531</span>).</li>
+  <li><strong>אינטראקציה (רעש × מין):</strong> <span class="stat">F(1, 20) = 1.91, p = .182, η<sub>p</sub>² = .087, ω<sub>p</sub>² = .040</span>.</li>
+</ul>
+
+<div class="fig-block">
+  <img src="figures/fig2_go_rt_2x2.png" alt="Figure 2">
+  <div class="fig-caption"><strong>איור 2:</strong> זמן תגובה ממוצע במטלת <span class="ltr">Go</span> (מ"ש, טריאלים נכונים ≥ 150 ms) לפי עוצמת רעש ומין. (A) גרף אינטראקציה (ממוצע ± SEM); (B) נתונים ברמת המשתתף.</div>
+  <div class="fig-caption-en">Figure 2: Mean Go reaction time (ms, correct trials ≥ 150 ms) by noise level and gender. (A) 2×2 interaction plot (Mean ± SEM); (B) Individual participant trajectories.</div>
+</div>
+
+<h3>ד. אנליזה 3: קורלציית מהירות-דיוק (Speed–Accuracy Trade-off) <span class="sig-badge">ממצאים מובהקים</span></h3>
+<div class="callout-sig">
+  <ul>
+    <li><strong>בדיקת הנחות:</strong> כל המשתנים נורמליים (<span class="ltr">Shapiro-Wilk p &gt; .07</span>).</li>
+    <li><strong>כלל המדגם (<span class="ltr">N = 22</span>):</strong> <span class="stat">Spearman ρ = .47, p = .027</span> (מובהק!) | <span class="stat">Pearson r = .40, r² = .16, p = .068</span> (גבולי).</li>
+    <li><strong>לפי עוצמת רעש:</strong> ב-<strong><span class="ltr">45 dB</span></strong> נמצא קשר חיובי <strong>מובהק</strong> (<span class="stat">Pearson r = .43, r² = .19, p = .044</span>; <span class="stat">Spearman ρ = .52, p = .012</span>), בעוד ב-<strong><span class="ltr">65 dB</span></strong> הקשר נחלש ואינו מובהק (<span class="ltr">r = .31, p = .164</span>; <span class="ltr">ρ = .27, p = .230</span>).</li>
+    <li><strong>לפי מין (ממצא בולט):</strong> אצל <strong>גברים (<span class="ltr">n = 10</span>)</strong> נמצא Speed–Accuracy Trade-off חזק ו<strong>מובהק</strong> (<span class="stat">Pearson r = .68, r² = .47, p = .029</span>; <span class="ltr">Spearman ρ = .61, p = .062</span> — כ-47% מהשונות בדיוק מוסברת ע"י זמן התגובה). אצל <strong>נשים (<span class="ltr">n = 12</span>)</strong> לא נמצא קשר (<span class="ltr">r = .12, p = .721</span>; <span class="ltr">ρ = .20, p = .540</span>) — כלומר נשים שמרו על אינהיביציה יציבה גם במהירויות גבוהות.</li>
+  </ul>
+</div>
+
+<div class="fig-block">
+  <img src="figures/fig3_speed_accuracy_correlation.png" alt="Figure 3">
+  <div class="fig-caption"><strong>איור 3:</strong> קשר ליניארי בין זמן תגובה ממוצע ב-<span class="ltr">Go</span> לבין אחוז הדיוק ב-<span class="ltr">No-Go</span> לפי מין (A; מובהק אצל גברים, <span class="ltr">r = .68, p = .029</span>) ולפי עוצמת רעש (B; מובהק ב-<span class="ltr">45 dB</span>, <span class="ltr">r = .43, p = .044</span>).</div>
+  <div class="fig-caption-en">Figure 3: Speed–Accuracy Trade-off correlations between mean Go RT (ms) and No-Go accuracy (%) by gender (A) and noise level (B), with linear regression lines.</div>
+</div>
+
+<h3>ה. אנליזת בקרה 4: עייפות וסדר התחלה <span class="sig-badge">ממצאים מובהקים — מפתח לדיון!</span></h3>
+<div class="callout-warn">
+  <ul>
+    <li><strong>אפקט עייפות (בלוק 1 מול בלוק 2):</strong> דיוק <span class="ltr">No-Go</span> ירד בצורה <strong>מובהקת</strong> מבלוק 1 (<span class="ltr">82.58 ± 11.69%</span>) לבלוק 2 (<span class="ltr">76.52 ± 13.40%</span>, ירידה של <span class="ltr">-6.06%</span>): <span class="stat">Paired t(21) = 2.20, p = .039, d<sub>z</sub> = 0.47</span> (<span class="ltr">Shapiro p = .049</span>; <span class="ltr">Wilcoxon W = 44.0, p = .070</span>). ב-<span class="ltr">Go RT</span> לא חל שינוי (<span class="ltr">337.7</span> מול <span class="ltr">335.8 ms</span>, <span class="ltr">t(21) = 0.52, p = .611</span>).</li>
+    <li><strong>אפקט סדר התחלה (<span class="ltr">45 dB</span> ראשון [<span class="ltr">n=12</span>] מול <span class="ltr">65 dB</span> ראשון [<span class="ltr">n=10</span>]):</strong> כל ההנחות תקינות (<span class="ltr">Shapiro p &gt; .08</span>, <span class="ltr">Levene p ≥ .70</span>). מי שהתחילו ב-<span class="ltr">45 dB</span> השיגו דיוק <span class="ltr">No-Go</span> כולל גבוה ב-<strong><span class="ltr">+9.48%</span></strong> (<span class="ltr">83.85 ± 9.49%</span> מול <span class="ltr">74.38 ± 10.35%</span>): <span class="stat">Independent t(20) = 2.24, p = .037, Cohen's d = 0.96</span> (<span class="stat">Mann-Whitney U = 93.0, p = .032</span>).</li>
+    <li><strong><span class="ltr">2×2 Mixed ANOVA (Order × Noise)</span> על דיוק <span class="ltr">No-Go</span>:</strong>
+      אפקט עיקרי מובהק לסדר (<span class="stat">F(1, 20) = 5.01, p = .037, η<sub>p</sub>² = .200, ω<sub>p</sub>² = .154</span>) ו<strong>אינטראקציה מובהקת</strong> (<span class="stat">F(1, 20) = 4.74, p = .042, η<sub>p</sub>² = .192, ω<sub>p</sub>² = .145</span>). קבוצת <span class="ltr">45→65</span> התחילה ב-<span class="ltr">86.5%</span> וירדה ל-<span class="ltr">81.3%</span>, ואילו קבוצת <span class="ltr">65→45</span> התחילה ב-<span class="ltr">77.9%</span> והמשיכה לרדת ל-<span class="ltr">70.8%</span> בבלוק השני (הבדל דרמטי ב-<span class="ltr">45 dB</span>: <span class="stat">t(20) = 4.17, p = .0005, d = 1.79</span>).</li>
+    <li><strong>משמעות לדיון:</strong> עייפות בין-בלוקית ושארית (Carryover) מהתחלה ברעש חזק (<span class="ltr">65 dB</span>) — שהפסקת 30 שניות לא הספיקה לבטל — מיסכו את היתרון של <span class="ltr">45 dB</span> בניתוח המשולב (אף שבבלוק 1 בלבד קבוצת <span class="ltr">45 dB</span> הובילה ב-<span class="ltr">+8.5%</span>). זו הצעה מעולה לניסוי המשך: הארכת ההפסקה או מערך בין-נבדקי!</li>
+  </ul>
+</div>
+
+<div class="fig-block">
+  <img src="figures/fig4_fatigue_and_order.png" alt="Figure 4">
+  <div class="fig-caption"><strong>איור 4:</strong> אנליזות בקרה לעייפות וסדר התחלה. (A–B) השוואת בלוק 1 מול בלוק 2 בדיוק <span class="ltr">No-Go</span> (ירידה מובהקת של 6.1%, <span class="ltr">p = .039</span>) וב-<span class="ltr">Go RT</span> (<span class="ltr">p = .611</span>); (C) אינטראקציה מובהקת בין סדר ההתחלה לעוצמת הרעש בדיוק <span class="ltr">No-Go</span> (<span class="ltr">p = .042</span>). פסי השגיאה מייצגים ±SEM.</div>
+  <div class="fig-caption-en">Figure 4: Control analyses for block fatigue (A–B) and starting order × noise interaction on No-Go accuracy (C; Mean ± SEM).</div>
+</div>
+
+<h3>ו. אנליזה אקספלורטורית 5: <span class="ltr">Go</span> מיד אחרי <span class="ltr">No-Go</span> לעומת אחרי <span class="ltr">Go</span> <span class="sig-badge">Post-Error Slowing מובהק!</span></h3>
+<div class="callout-sig">
+  <ul>
+    <li><strong>כלל טריאלי <span class="ltr">Go</span> אחרי <span class="ltr">No-Go</span> מול אחרי <span class="ltr">Go</span> (<span class="ltr">N = 22</span>):</strong> <span class="ltr">346.1 ± 56.7 ms</span> מול <span class="ltr">334.1 ± 44.5 ms</span> (האטה של <span class="ltr">+12.0 ms</span>) — מגמה לא מובהקת כשמאחדים עצירות נכונות ושגויות (<span class="ltr">t(21) = 1.71, p = .101, d<sub>z</sub> = 0.37</span>; <span class="ltr">Shapiro p = .002</span>; <span class="ltr">Wilcoxon W = 79.0, p = .129</span>).</li>
+    <li><strong>פיצול לפי תוצאת הטריאל הקודם:</strong>
+      <ul>
+        <li>אחרי <strong>עצירה נכונה</strong> (<span class="ltr">344.7 ± 56.1 ms</span>) מול אחרי <span class="ltr">Go</span> (<span class="ltr">334.1 ms</span>): <span class="ltr">Δ = +10.7 ms</span> — לא מובהק (<span class="ltr">t(21) = 1.51, p = .147</span>; <span class="ltr">Wilcoxon p = .248</span>).</li>
+        <li>אחרי <strong>טעות עצירה ב-<span class="ltr">X</span> (Post-Error Slowing)</strong> (<span class="ltr">362.5 ± 75.0 ms</span>) מול אחרי <span class="ltr">Go</span> (<span class="ltr">334.1 ms</span>): <strong>האטה מובהקת של <span class="ltr">+28.4 ± 48.7 ms</span>!</strong> <span class="stat">Paired t(21) = 2.73, p = .012, d<sub>z</sub> = 0.58</span> | <span class="stat">Wilcoxon W = 41.0, p = .0042</span> (אפקט בינוני-גדול!).</li>
+        <li>אחרי טעות מול אחרי עצירה נכונה: <span class="ltr">Δ = +17.8 ms</span> (<span class="ltr">Shapiro p = .564</span>), <span class="stat">Paired t(21) = 2.45, p = .023, d<sub>z</sub> = 0.52</span> (<span class="ltr">Wilcoxon p = .054</span>).</li>
+      </ul>
+    </li>
+    <li><strong>עקביות בין התנאים:</strong> ההאטה לא השתנתה מובהקותית בין <span class="ltr">45</span> ל-<span class="ltr">65 dB</span> (<span class="ltr">p = .476</span>) או בין המינים (<span class="ltr">p = .452</span>) — משקפת מנגנון בקרה קוגניטיבית אוניברסלי של זהירות מוגברת מיד לאחר טעות (<a href="https://doi.org/10.3389/fpsyg.2011.00233">Danielmeier &amp; Ullsperger, 2011</a>).</li>
+  </ul>
+</div>
+
+<div class="fig-block">
+  <img src="figures/fig5_sequential_post_nogo.png" alt="Figure 5">
+  <div class="fig-caption"><strong>איור 5:</strong> השפעת סוג הטריאל הקודם על <span class="ltr">Go RT</span>. (A) השוואה מזווגת בין <span class="ltr">Go</span> אחרי <span class="ltr">Go</span> לבין <span class="ltr">Go</span> אחרי <span class="ltr">No-Go</span> (<span class="ltr">Δ = +12.0 ms</span>, לא מובהק); (B) פיצול החושף Post-Error Slowing מובהק של <span class="ltr">+28.4 ms</span> מיד לאחר טעות ב-<span class="ltr">X</span> (<span class="ltr">p = .012</span>, <span class="ltr">Wilcoxon p = .004</span>; ממוצע ± SEM ונקודות משתתפים).</div>
+  <div class="fig-caption-en">Figure 5: Sequential effect of preceding trial type on Go RT. (A) Go after Go vs. Go after No-Go; (B) Breakdown showing significant Post-Error Slowing after No-Go errors (+28.4 ms, p = .012, Wilcoxon p = .004; Mean ± SEM with individual dots).</div>
+</div>
+
+<h2>5. רשימת מקורות מאומתת (References)</h2>
+<div class="refs">
+  <p>Berger, A., &amp; Kiefer, M. (2021). Comparison of different response time outlier exclusion methods: A simulation study. <em>Frontiers in Psychology</em>, 12, 675558. <a href="https://doi.org/10.3389/fpsyg.2021.675558">https://doi.org/10.3389/fpsyg.2021.675558</a></p>
+  <p>Danielmeier, C., &amp; Ullsperger, M. (2011). Post-error adjustments. <em>Frontiers in Psychology</em>, 2, 233. <a href="https://doi.org/10.3389/fpsyg.2011.00233">https://doi.org/10.3389/fpsyg.2011.00233</a></p>
+  <p>Luce, R. D. (1986). <em>Response times: Their role in inferring elementary mental organization</em>. Oxford University Press.</p>
+  <p>Ratcliff, R. (1993). Methods for dealing with reaction time outliers. <em>Psychological Bulletin</em>, 114(3), 510–532. <a href="https://doi.org/10.1037/0033-2909.114.3.510">https://doi.org/10.1037/0033-2909.114.3.510</a></p>
+  <p>Sikström, S., &amp; Söderlund, G. (2007). Stimulus-dependent dopamine release in attention-deficit/hyperactivity disorder. <em>Psychological Review</em>, 114(4), 1047–1075. <a href="https://doi.org/10.1037/0033-295X.114.4.1047">https://doi.org/10.1037/0033-295X.114.4.1047</a></p>
+  <p>Sjoberg, E. A., &amp; Cole, G. G. (2018). Sex differences on the Go/No-Go test of inhibition. <em>Archives of Sexual Behavior</em>, 47(2), 537–542. <a href="https://doi.org/10.1007/s10508-017-1010-9">https://doi.org/10.1007/s10508-017-1010-9</a></p>
+  <p>Söderlund, G. B., Sikström, S., Loftesnes, J. M., &amp; Sonuga-Barke, E. J. (2010). The effects of background white noise on memory performance in inattentive school children. <em>Behavioral and Brain Functions</em>, 6, 55. <a href="https://doi.org/10.1186/1744-9081-6-55">https://doi.org/10.1186/1744-9081-6-55</a></p>
+  <p>Wessel, J. R. (2018). Prepotent motor activity and inhibitory control demands in different variants of the go/no-go paradigm. <em>Psychophysiology</em>, 55(3), e12871. <a href="https://doi.org/10.1111/psyp.12871">https://doi.org/10.1111/psyp.12871</a></p>
+  <p>Whelan, R. (2008). Effective analysis of reaction time data. <em>The Psychological Record</em>, 58(3), 475–482. <a href="https://doi.org/10.1007/BF03395630">https://doi.org/10.1007/BF03395630</a></p>
+</div>
+
+</body>
+</html>
